@@ -1,0 +1,1891 @@
+stimulus_id,model_answer
+TGD_0001,No
+TGD_0002,Yes
+TGD_0003,Yes
+TGD_0004,No
+TGD_0005,No
+TGD_0006,Yes
+TGD_0007,No
+TGD_0008,Yes
+TGD_0009,Yes
+TGD_0010,No
+TGD_0011,No
+TGD_0012,Yes
+TGD_0013,Yes
+TGD_0014,Yes
+TGD_0015,Yes
+TGD_0016,No
+TGD_0017,Yes
+TGD_0018,Yes
+TGD_0019,No
+TGD_0020,Yes
+TGD_0021,Yes
+TGD_0022,No
+TGD_0023,Yes
+TGD_0024,No
+TGD_0025,No
+TGD_0026,Yes
+TGD_0027,Yes
+TGD_0028,No
+TGD_0029,Yes
+TGD_0030,Yes
+TGD_0031,No
+TGD_0032,Yes
+TGD_0033,Yes
+TGD_0034,No
+TGD_0035,Yes
+TGD_0036,Yes
+TGD_0037,Yes
+TGD_0038,Yes
+TGD_0039,Yes
+TGD_0040,No
+TGD_0041,Yes
+TGD_0042,Yes
+TGD_0043,Yes
+TGD_0044,Yes
+TGD_0045,Yes
+TGD_0046,Yes
+TGD_0047,No
+TGD_0048,Yes
+TGD_0049,Yes
+TGD_0050,Yes
+TGD_0051,Yes
+TGD_0052,Yes
+TGD_0053,Yes
+TGD_0054,Yes
+TGD_0055,No
+TGD_0056,Yes
+TGD_0057,Yes
+TGD_0058,No
+TGD_0059,No
+TGD_0060,Yes
+TGD_0061,No
+TGD_0062,Yes
+TGD_0063,Yes
+TGD_0064,No
+TGD_0065,Yes
+TGD_0066,Yes
+TGD_0067,No
+TGD_0068,Yes
+TGD_0069,Yes
+TGD_0070,Yes
+TGD_0071,Yes
+TGD_0072,Yes
+TGD_0073,No
+TGD_0074,Yes
+TGD_0075,Yes
+TGD_0076,No
+TGD_0077,Yes
+TGD_0078,Yes
+TGD_0079,No
+TGD_0080,Yes
+TGD_0081,Yes
+TGD_0082,No
+TGD_0083,No
+TGD_0084,Yes
+TGD_0085,No
+TGD_0086,Yes
+TGD_0087,Yes
+TGD_0088,No
+TGD_0089,Yes
+TGD_0090,Yes
+TGD_0091,Yes
+TGD_0092,Yes
+TGD_0093,Yes
+TGD_0094,Yes
+TGD_0095,Yes
+TGD_0096,Yes
+TGD_0097,Yes
+TGD_0098,Yes
+TGD_0099,Yes
+TGD_0100,Yes
+TGD_0101,Yes
+TGD_0102,Yes
+TGD_0103,Yes
+TGD_0104,Yes
+TGD_0105,Yes
+TGD_0106,Yes
+TGD_0107,Yes
+TGD_0108,Yes
+TGD_0109,No
+TGD_0110,Yes
+TGD_0111,Yes
+TGD_0112,Yes
+TGD_0113,Yes
+TGD_0114,Yes
+TGD_0115,No
+TGD_0116,Yes
+TGD_0117,Yes
+TGD_0118,No
+TGD_0119,No
+TGD_0120,Yes
+TGD_0121,No
+TGD_0122,Yes
+TGD_0123,Yes
+TGD_0124,No
+TGD_0125,No
+TGD_0126,Yes
+TGD_0127,No
+TGD_0128,No
+TGD_0129,Yes
+TGD_0130,No
+TGD_0131,Yes
+TGD_0132,Yes
+TGD_0133,No
+TGD_0134,Yes
+TGD_0135,Yes
+TGD_0136,No
+TGD_0137,Yes
+TGD_0138,Yes
+TGD_0139,No
+TGD_0140,Yes
+TGD_0141,No
+TGD_0142,no
+TGD_0143,yes
+TGD_0144,Yes
+TGD_0145,No
+TGD_0146,Yes
+TGD_0147,Yes
+TGD_0148,No
+TGD_0149,No
+TGD_0150,Yes
+TGD_0151,Yes
+TGD_0152,Yes
+TGD_0153,Yes
+TGD_0154,No
+TGD_0155,Yes
+TGD_0156,Yes
+TGD_0157,Yes
+TGD_0158,Yes
+TGD_0159,Yes
+TGD_0160,Yes
+TGD_0161,Yes
+TGD_0162,Yes
+TGD_0163,no
+TGD_0164,Yes
+TGD_0165,Yes
+TGD_0166,Yes
+TGD_0167,Yes
+TGD_0168,Yes
+TGD_0169,No
+TGD_0170,Yes
+TGD_0171,Yes
+TGD_0172,No
+TGD_0173,Yes
+TGD_0174,Yes
+TGD_0175,Yes
+TGD_0176,Yes
+TGD_0177,Yes
+TGD_0178,Yes
+TGD_0179,Yes
+TGD_0180,Yes
+TGD_0181,No
+TGD_0182,Yes
+TGD_0183,Yes
+TGD_0184,No
+TGD_0185,Yes
+TGD_0186,Yes
+TGD_0187,No
+TGD_0188,Yes
+TGD_0189,Yes
+TGD_0190,No
+TGD_0191,Yes
+TGD_0192,Yes
+TGD_0193,No
+TGD_0194,Yes
+TGD_0195,Yes
+TGD_0196,No
+TGD_0197,No
+TGD_0198,Yes
+TGD_0199,Yes
+TGD_0200,Yes
+TGD_0201,Yes
+TGD_0202,Yes
+TGD_0203,Yes
+TGD_0204,Yes
+TGD_0205,Yes
+TGD_0206,Yes
+TGD_0207,Yes
+TGD_0208,Yes
+TGD_0209,Yes
+TGD_0210,Yes
+TGD_0211,Yes
+TGD_0212,Yes
+TGD_0213,Yes
+TGD_0214,Yes
+TGD_0215,Yes
+TGD_0216,Yes
+TGD_0217,no
+TGD_0218,Yes
+TGD_0219,Yes
+TGD_0220,no
+TGD_0221,Yes
+TGD_0222,Yes
+TGD_0223,No
+TGD_0224,Yes
+TGD_0225,Yes
+TGD_0226,No
+TGD_0227,Yes
+TGD_0228,Yes
+TGD_0229,No
+TGD_0230,Yes
+TGD_0231,Yes
+TGD_0232,no
+TGD_0233,Yes
+TGD_0234,Yes
+TGD_0235,No
+TGD_0236,Yes
+TGD_0237,Yes
+TGD_0238,Yes
+TGD_0239,Yes
+TGD_0240,Yes
+TGD_0241,No
+TGD_0242,Yes
+TGD_0243,Yes
+TGD_0244,No
+TGD_0245,Yes
+TGD_0246,Yes
+TGD_0247,Yes
+TGD_0248,Yes
+TGD_0249,Yes
+TGD_0250,No
+TGD_0251,Yes
+TGD_0252,Yes
+TGD_0253,Yes
+TGD_0254,Yes
+TGD_0255,Yes
+TGD_0256,Yes
+TGD_0257,Yes
+TGD_0258,Yes
+TGD_0259,Yes
+TGD_0260,Yes
+TGD_0261,Yes
+TGD_0262,Yes
+TGD_0263,Yes
+TGD_0264,Yes
+TGD_0265,Yes
+TGD_0266,Yes
+TGD_0267,Yes
+TGD_0268,Yes
+TGD_0269,Yes
+TGD_0270,Yes
+TGD_0271,No
+TGD_0272,Yes
+TGD_0273,Yes
+TGD_0274,No
+TGD_0275,No
+TGD_0276,Yes
+TGD_0277,No
+TGD_0278,Yes
+TGD_0279,No
+TGD_0280,No
+TGD_0281,Yes
+TGD_0282,Yes
+TGD_0283,No
+TGD_0284,No
+TGD_0285,Yes
+TGD_0286,Yes
+TGD_0287,No
+TGD_0288,Yes
+TGD_0289,No
+TGD_0290,No
+TGD_0291,Yes
+TGD_0292,Yes
+TGD_0293,No
+TGD_0294,Yes
+TGD_0295,Yes
+TGD_0296,Yes
+TGD_0297,Yes
+TGD_0298,Yes
+TGD_0299,No
+TGD_0300,Yes
+TGD_0301,Yes
+TGD_0302,Yes
+TGD_0303,Yes
+TGD_0304,Yes
+TGD_0305,No
+TGD_0306,Yes
+TGD_0307,No
+TGD_0308,Yes
+TGD_0309,Yes
+TGD_0310,Yes
+TGD_0311,No
+TGD_0312,Yes
+TGD_0313,Yes
+TGD_0314,Yes
+TGD_0315,No
+TGD_0316,Yes
+TGD_0317,No
+TGD_0318,Yes
+TGD_0319,Yes
+TGD_0320,Yes
+TGD_0321,Yes
+TGD_0322,No
+TGD_0323,Yes
+TGD_0324,Yes
+TGD_0325,No
+TGD_0326,Yes
+TGD_0327,No
+TGD_0328,No
+TGD_0329,No
+TGD_0330,Yes
+TGD_0331,No
+TGD_0332,Yes
+TGD_0333,No
+TGD_0334,No
+TGD_0335,Yes
+TGD_0336,No
+TGD_0337,No
+TGD_0338,Yes
+TGD_0339,Yes
+TGD_0340,No
+TGD_0341,No
+TGD_0342,Yes
+TGD_0343,No
+TGD_0344,Yes
+TGD_0345,No
+TGD_0346,Yes
+TGD_0347,No
+TGD_0348,No
+TGD_0349,Yes
+TGD_0350,Yes
+TGD_0351,Yes
+TGD_0352,No
+TGD_0353,Yes
+TGD_0354,Yes
+TGD_0355,Yes
+TGD_0356,Yes
+TGD_0357,Yes
+TGD_0358,No
+TGD_0359,No
+TGD_0360,Yes
+TGD_0361,No
+TGD_0362,Yes
+TGD_0363,Yes
+TGD_0364,No
+TGD_0365,Yes
+TGD_0366,Yes
+TGD_0367,Yes
+TGD_0368,Yes
+TGD_0369,Yes
+TGD_0370,No
+TGD_0371,Yes
+TGD_0372,Yes
+TGD_0373,Yes
+TGD_0374,Yes
+TGD_0375,Yes
+TGD_0376,Yes
+TGD_0377,Yes
+TGD_0378,Yes
+TGD_0379,No
+TGD_0380,Yes
+TGD_0381,Yes
+TGD_0382,No
+TGD_0383,No
+TGD_0384,Yes
+TGD_0385,No
+TGD_0386,Yes
+TGD_0387,Yes
+TGD_0388,No
+TGD_0389,No
+TGD_0390,Yes
+TGD_0391,No
+TGD_0392,No
+TGD_0393,Yes
+TGD_0394,No
+TGD_0395,Yes
+TGD_0396,Yes
+TGD_0397,No
+TGD_0398,Yes
+TGD_0399,No
+TGD_0400,No
+TGD_0401,No
+TGD_0402,Yes
+TGD_0403,No
+TGD_0404,Yes
+TGD_0405,Yes
+TGD_0406,No
+TGD_0407,No
+TGD_0408,Yes
+TGD_0409,Yes
+TGD_0410,Yes
+TGD_0411,Yes
+TGD_0412,No
+TGD_0413,Yes
+TGD_0414,Yes
+TGD_0415,Yes
+TGD_0416,Yes
+TGD_0417,Yes
+TGD_0418,No
+TGD_0419,No
+TGD_0420,Yes
+TGD_0421,No
+TGD_0422,Yes
+TGD_0423,Yes
+TGD_0424,No
+TGD_0425,Yes
+TGD_0426,Yes
+TGD_0427,Yes
+TGD_0428,No
+TGD_0429,Yes
+TGD_0430,No
+TGD_0431,Yes
+TGD_0432,Yes
+TGD_0433,No
+TGD_0434,Yes
+TGD_0435,No
+TGD_0436,No
+TGD_0437,No
+TGD_0438,Yes
+TGD_0439,No
+TGD_0440,Yes
+TGD_0441,Yes
+TGD_0442,No
+TGD_0443,Yes
+TGD_0444,Yes
+TGD_0445,No
+TGD_0446,Yes
+TGD_0447,No
+TGD_0448,No
+TGD_0449,Yes
+TGD_0450,Yes
+TGD_0451,No
+TGD_0452,Yes
+TGD_0453,Yes
+TGD_0454,No
+TGD_0455,Yes
+TGD_0456,Yes
+TGD_0457,No
+TGD_0458,Yes
+TGD_0459,Yes
+TGD_0460,No
+TGD_0461,Yes
+TGD_0462,Yes
+TGD_0463,Yes
+TGD_0464,Yes
+TGD_0465,Yes
+TGD_0466,No
+TGD_0467,Yes
+TGD_0468,Yes
+TGD_0469,Yes
+TGD_0470,Yes
+TGD_0471,Yes
+TGD_0472,Yes
+TGD_0473,Yes
+TGD_0474,Yes
+TGD_0475,No
+TGD_0476,Yes
+TGD_0477,Yes
+TGD_0478,Yes
+TGD_0479,Yes
+TGD_0480,Yes
+TGD_0481,Yes
+TGD_0482,Yes
+TGD_0483,Yes
+TGD_0484,Yes
+TGD_0485,Yes
+TGD_0486,Yes
+TGD_0487,Yes
+TGD_0488,No
+TGD_0489,Yes
+TGD_0490,No
+TGD_0491,No
+TGD_0492,Yes
+TGD_0493,Yes
+TGD_0494,Yes
+TGD_0495,Yes
+TGD_0496,No
+TGD_0497,No
+TGD_0498,Yes
+TGD_0499,No
+TGD_0500,Yes
+TGD_0501,Yes
+TGD_0502,Yes
+TGD_0503,Yes
+TGD_0504,Yes
+TGD_0505,Yes
+TGD_0506,Yes
+TGD_0507,Yes
+TGD_0508,No
+TGD_0509,Yes
+TGD_0510,Yes
+TGD_0511,Yes
+TGD_0512,No
+TGD_0513,Yes
+TGD_0514,No
+TGD_0515,Yes
+TGD_0516,Yes
+TGD_0517,Yes
+TGD_0518,No
+TGD_0519,Yes
+TGD_0520,No
+TGD_0521,Yes
+TGD_0522,Yes
+TGD_0523,Yes
+TGD_0524,No
+TGD_0525,Yes
+TGD_0526,Yes
+TGD_0527,Yes
+TGD_0528,Yes
+TGD_0529,Yes
+TGD_0530,Yes
+TGD_0531,Yes
+TGD_0532,Yes
+TGD_0533,Yes
+TGD_0534,Yes
+TGD_0535,Yes
+TGD_0536,Yes
+TGD_0537,Yes
+TGD_0538,Yes
+TGD_0539,Yes
+TGD_0540,Yes
+TGD_0541,No
+TGD_0542,No
+TGD_0543,No
+TGD_0544,No
+TGD_0545,Yes
+TGD_0546,No
+TGD_0547,No
+TGD_0548,No
+TGD_0549,No
+TGD_0550,No
+TGD_0551,No
+TGD_0552,Yes
+TGD_0553,No
+TGD_0554,Yes
+TGD_0555,No
+TGD_0556,No
+TGD_0557,No
+TGD_0558,No
+TGD_0559,No
+TGD_0560,No
+TGD_0561,Yes
+TGD_0562,No
+TGD_0563,No
+TGD_0564,Yes
+TGD_0565,No
+TGD_0566,Yes
+TGD_0567,Yes
+TGD_0568,No
+TGD_0569,No
+TGD_0570,Yes
+TGD_0571,No
+TGD_0572,Yes
+TGD_0573,Yes
+TGD_0574,No
+TGD_0575,Yes
+TGD_0576,Yes
+TGD_0577,No
+TGD_0578,Yes
+TGD_0579,No
+TGD_0580,No
+TGD_0581,Yes
+TGD_0582,Yes
+TGD_0583,No
+TGD_0584,Yes
+TGD_0585,No
+TGD_0586,No
+TGD_0587,Yes
+TGD_0588,Yes
+TGD_0589,Yes
+TGD_0590,Yes
+TGD_0591,Yes
+TGD_0592,No
+TGD_0593,No
+TGD_0594,Yes
+TGD_0595,No
+TGD_0596,Yes
+TGD_0597,No
+TGD_0598,No
+TGD_0599,No
+TGD_0600,No
+TGD_0601,No
+TGD_0602,No
+TGD_0603,Yes
+TGD_0604,No
+TGD_0605,No
+TGD_0606,Yes
+TGD_0607,No
+TGD_0608,No
+TGD_0609,No
+TGD_0610,No
+TGD_0611,No
+TGD_0612,No
+TGD_0613,No
+TGD_0614,Yes
+TGD_0615,No
+TGD_0616,No
+TGD_0617,No
+TGD_0618,Yes
+TGD_0619,No
+TGD_0620,Yes
+TGD_0621,Yes
+TGD_0622,No
+TGD_0623,No
+TGD_0624,Yes
+TGD_0625,No
+TGD_0626,Yes
+TGD_0627,Yes
+TGD_0628,No
+TGD_0629,Yes
+TGD_0630,Yes
+TGD_0631,No
+TGD_0632,Yes
+TGD_0633,Yes
+TGD_0634,No
+TGD_0635,No
+TGD_0636,Yes
+TGD_0637,Yes
+TGD_0638,Yes
+TGD_0639,No
+TGD_0640,No
+TGD_0641,Yes
+TGD_0642,Yes
+TGD_0643,Yes
+TGD_0644,Yes
+TGD_0645,Yes
+TGD_0646,Yes
+TGD_0647,Yes
+TGD_0648,Yes
+TGD_0649,No
+TGD_0650,No
+TGD_0651,No
+TGD_0652,No
+TGD_0653,No
+TGD_0654,Yes
+TGD_0655,No
+TGD_0656,No
+TGD_0657,Yes
+TGD_0658,No
+TGD_0659,No
+TGD_0660,Yes
+TGD_0661,No
+TGD_0662,No
+TGD_0663,No
+TGD_0664,No
+TGD_0665,No
+TGD_0666,Yes
+TGD_0667,No
+TGD_0668,No
+TGD_0669,No
+TGD_0670,No
+TGD_0671,No
+TGD_0672,Yes
+TGD_0673,No
+TGD_0674,Yes
+TGD_0675,Yes
+TGD_0676,No
+TGD_0677,Yes
+TGD_0678,No
+TGD_0679,Yes
+TGD_0680,Yes
+TGD_0681,No
+TGD_0682,No
+TGD_0683,Yes
+TGD_0684,Yes
+TGD_0685,Yes
+TGD_0686,No
+TGD_0687,Yes
+TGD_0688,No
+TGD_0689,Yes
+TGD_0690,No
+TGD_0691,No
+TGD_0692,No
+TGD_0693,No
+TGD_0694,Yes
+TGD_0695,No
+TGD_0696,Yes
+TGD_0697,Yes
+TGD_0698,No
+TGD_0699,Yes
+TGD_0700,Yes
+TGD_0701,No
+TGD_0702,Yes
+TGD_0703,No
+TGD_0704,No
+TGD_0705,Yes
+TGD_0706,Yes
+TGD_0707,No
+TGD_0708,Yes
+TGD_0709,No
+TGD_0710,No
+TGD_0711,Yes
+TGD_0712,No
+TGD_0713,No
+TGD_0714,No
+TGD_0715,No
+TGD_0716,No
+TGD_0717,No
+TGD_0718,Yes
+TGD_0719,No
+TGD_0720,Yes
+TGD_0721,No
+TGD_0722,Yes
+TGD_0723,No
+TGD_0724,No
+TGD_0725,Yes
+TGD_0726,Yes
+TGD_0727,No
+TGD_0728,No
+TGD_0729,No
+TGD_0730,Yes
+TGD_0731,No
+TGD_0732,No
+TGD_0733,Yes
+TGD_0734,No
+TGD_0735,No
+TGD_0736,No
+TGD_0737,No
+TGD_0738,Yes
+TGD_0739,Yes
+TGD_0740,Yes
+TGD_0741,Yes
+TGD_0742,Yes
+TGD_0743,No
+TGD_0744,Yes
+TGD_0745,Yes
+TGD_0746,No
+TGD_0747,No
+TGD_0748,Yes
+TGD_0749,Yes
+TGD_0750,Yes
+TGD_0751,Yes
+TGD_0752,No
+TGD_0753,Yes
+TGD_0754,Yes
+TGD_0755,No
+TGD_0756,Yes
+TGD_0757,No
+TGD_0758,No
+TGD_0759,Yes
+TGD_0760,Yes
+TGD_0761,No
+TGD_0762,Yes
+TGD_0763,No
+TGD_0764,Yes
+TGD_0765,No
+TGD_0766,No
+TGD_0767,No
+TGD_0768,Yes
+TGD_0769,No
+TGD_0770,Yes
+TGD_0771,Yes
+TGD_0772,Yes
+TGD_0773,Yes
+TGD_0774,Yes
+TGD_0775,No
+TGD_0776,Yes
+TGD_0777,Yes
+TGD_0778,No
+TGD_0779,No
+TGD_0780,Yes
+TGD_0781,No
+TGD_0782,Yes
+TGD_0783,Yes
+TGD_0784,No
+TGD_0785,No
+TGD_0786,Yes
+TGD_0787,No
+TGD_0788,No
+TGD_0789,Yes
+TGD_0790,No
+TGD_0791,Yes
+TGD_0792,Yes
+TGD_0793,No
+TGD_0794,No
+TGD_0795,Yes
+TGD_0796,Yes
+TGD_0797,No
+TGD_0798,Yes
+TGD_0799,Yes
+TGD_0800,No
+TGD_0801,Yes
+TGD_0802,Yes
+TGD_0803,Yes
+TGD_0804,Yes
+TGD_0805,No
+TGD_0806,Yes
+TGD_0807,Yes
+TGD_0808,Yes
+TGD_0809,No
+TGD_0810,Yes
+TGD_0811,No
+TGD_0812,No
+TGD_0813,Yes
+TGD_0814,No
+TGD_0815,No
+TGD_0816,No
+TGD_0817,No
+TGD_0818,Yes
+TGD_0819,No
+TGD_0820,No
+TGD_0821,No
+TGD_0822,No
+TGD_0823,No
+TGD_0824,Yes
+TGD_0825,Yes
+TGD_0826,No
+TGD_0827,No
+TGD_0828,No
+TGD_0829,No
+TGD_0830,No
+TGD_0831,No
+TGD_0832,No
+TGD_0833,No
+TGD_0834,No
+TGD_0835,No
+TGD_0836,Yes
+TGD_0837,Yes
+TGD_0838,No
+TGD_0839,No
+TGD_0840,No
+TGD_0841,No
+TGD_0842,Yes
+TGD_0843,No
+TGD_0844,No
+TGD_0845,No
+TGD_0846,No
+TGD_0847,No
+TGD_0848,Yes
+TGD_0849,Yes
+TGD_0850,No
+TGD_0851,Yes
+TGD_0852,No
+TGD_0853,No
+TGD_0854,Yes
+TGD_0855,Yes
+TGD_0856,No
+TGD_0857,No
+TGD_0858,Yes
+TGD_0859,Yes
+TGD_0860,Yes
+TGD_0861,Yes
+TGD_0862,No
+TGD_0863,Yes
+TGD_0864,Yes
+TGD_0865,No
+TGD_0866,No
+TGD_0867,Yes
+TGD_0868,No
+TGD_0869,No
+TGD_0870,No
+TGD_0871,No
+TGD_0872,Yes
+TGD_0873,Yes
+TGD_0874,No
+TGD_0875,No
+TGD_0876,No
+TGD_0877,No
+TGD_0878,Yes
+TGD_0879,No
+TGD_0880,No
+TGD_0881,Yes
+TGD_0882,No
+TGD_0883,No
+TGD_0884,Yes
+TGD_0885,Yes
+TGD_0886,No
+TGD_0887,Yes
+TGD_0888,No
+TGD_0889,No
+TGD_0890,No
+TGD_0891,Yes
+TGD_0892,No
+TGD_0893,No
+TGD_0894,Yes
+TGD_0895,No
+TGD_0896,Yes
+TGD_0897,Yes
+TGD_0898,No
+TGD_0899,No
+TGD_0900,No
+TGD_0901,No
+TGD_0902,Yes
+TGD_0903,Yes
+TGD_0904,No
+TGD_0905,No
+TGD_0906,Yes
+TGD_0907,No
+TGD_0908,Yes
+TGD_0909,Yes
+TGD_0910,Yes
+TGD_0911,No
+TGD_0912,Yes
+TGD_0913,Yes
+TGD_0914,No
+TGD_0915,Yes
+TGD_0916,Yes
+TGD_0917,No
+TGD_0918,Yes
+TGD_0919,No
+TGD_0920,Yes
+TGD_0921,No
+TGD_0922,No
+TGD_0923,No
+TGD_0924,No
+TGD_0925,No
+TGD_0926,Yes
+TGD_0927,No
+TGD_0928,No
+TGD_0929,No
+TGD_0930,No
+TGD_0931,No
+TGD_0932,Yes
+TGD_0933,Yes
+TGD_0934,No
+TGD_0935,No
+TGD_0936,No
+TGD_0937,No
+TGD_0938,No
+TGD_0939,Yes
+TGD_0940,No
+TGD_0941,No
+TGD_0942,Yes
+TGD_0943,No
+TGD_0944,No
+TGD_0945,Yes
+TGD_0946,No
+TGD_0947,No
+TGD_0948,Yes
+TGD_0949,Yes
+TGD_0950,No
+TGD_0951,Yes
+TGD_0952,Yes
+TGD_0953,Yes
+TGD_0954,No
+TGD_0955,No
+TGD_0956,No
+TGD_0957,Yes
+TGD_0958,No
+TGD_0959,No
+TGD_0960,Yes
+TGD_0961,No
+TGD_0962,No
+TGD_0963,Yes
+TGD_0964,Yes
+TGD_0965,No
+TGD_0966,Yes
+TGD_0967,Yes
+TGD_0968,No
+TGD_0969,No
+TGD_0970,Yes
+TGD_0971,Yes
+TGD_0972,No
+TGD_0973,No
+TGD_0974,No
+TGD_0975,Yes
+TGD_0976,No
+TGD_0977,Yes
+TGD_0978,No
+TGD_0979,No
+TGD_0980,No
+TGD_0981,Yes
+TGD_0982,No
+TGD_0983,No
+TGD_0984,No
+TGD_0985,No
+TGD_0986,Yes
+TGD_0987,Yes
+TGD_0988,No
+TGD_0989,No
+TGD_0990,No
+TGD_0991,No
+TGD_0992,No
+TGD_0993,Yes
+TGD_0994,No
+TGD_0995,No
+TGD_0996,No
+TGD_0997,No
+TGD_0998,No
+TGD_0999,No
+TGD_1000,No
+TGD_1001,Yes
+TGD_1002,No
+TGD_1003,No
+TGD_1004,Yes
+TGD_1005,No
+TGD_1006,No
+TGD_1007,No
+TGD_1008,No
+TGD_1009,No
+TGD_1010,Yes
+TGD_1011,Yes
+TGD_1012,No
+TGD_1013,Yes
+TGD_1014,Yes
+TGD_1015,No
+TGD_1016,Yes
+TGD_1017,No
+TGD_1018,No
+TGD_1019,No
+TGD_1020,Yes
+TGD_1021,No
+TGD_1022,Yes
+TGD_1023,No
+TGD_1024,No
+TGD_1025,Yes
+TGD_1026,Yes
+TGD_1027,No
+TGD_1028,No
+TGD_1029,Yes
+TGD_1030,No
+TGD_1031,No
+TGD_1032,Yes
+TGD_1033,No
+TGD_1034,No
+TGD_1035,Yes
+TGD_1036,No
+TGD_1037,No
+TGD_1038,No
+TGD_1039,No
+TGD_1040,No
+TGD_1041,Yes
+TGD_1042,No
+TGD_1043,No
+TGD_1044,Yes
+TGD_1045,No
+TGD_1046,Yes
+TGD_1047,Yes
+TGD_1048,No
+TGD_1049,No
+TGD_1050,Yes
+TGD_1051,No
+TGD_1052,Yes
+TGD_1053,Yes
+TGD_1054,No
+TGD_1055,No
+TGD_1056,Yes
+TGD_1057,No
+TGD_1058,Yes
+TGD_1059,Yes
+TGD_1060,No
+TGD_1061,No
+TGD_1062,Yes
+TGD_1063,No
+TGD_1064,No
+TGD_1065,No
+TGD_1066,Yes
+TGD_1067,No
+TGD_1068,No
+TGD_1069,No
+TGD_1070,No
+TGD_1071,no
+TGD_1072,Yes
+TGD_1073,No
+TGD_1074,Yes
+TGD_1075,No
+TGD_1076,No
+TGD_1077,Yes
+TGD_1078,No
+TGD_1079,Yes
+TGD_1080,no
+TGD_1081,No
+TGD_1082,Yes
+TGD_1083,No
+TGD_1084,No
+TGD_1085,No
+TGD_1086,No
+TGD_1087,No
+TGD_1088,Yes
+TGD_1089,No
+TGD_1090,No
+TGD_1091,No
+TGD_1092,Yes
+TGD_1093,No
+TGD_1094,No
+TGD_1095,Yes
+TGD_1096,No
+TGD_1097,No
+TGD_1098,No
+TGD_1099,No
+TGD_1100,No
+TGD_1101,No
+TGD_1102,No
+TGD_1103,No
+TGD_1104,No
+TGD_1105,No
+TGD_1106,No
+TGD_1107,No
+TGD_1108,No
+TGD_1109,No
+TGD_1110,no
+TGD_1111,No
+TGD_1112,Yes
+TGD_1113,Yes
+TGD_1114,No
+TGD_1115,No
+TGD_1116,No
+TGD_1117,No
+TGD_1118,No
+TGD_1119,No
+TGD_1120,No
+TGD_1121,Yes
+TGD_1122,no
+TGD_1123,No
+TGD_1124,No
+TGD_1125,No
+TGD_1126,No
+TGD_1127,No
+TGD_1128,No
+TGD_1129,No
+TGD_1130,No
+TGD_1131,No
+TGD_1132,No
+TGD_1133,No
+TGD_1134,no
+TGD_1135,No
+TGD_1136,No
+TGD_1137,No
+TGD_1138,No
+TGD_1139,No
+TGD_1140,No
+TGD_1141,No
+TGD_1142,No
+TGD_1143,Yes
+TGD_1144,No
+TGD_1145,Yes
+TGD_1146,Yes
+TGD_1147,No
+TGD_1148,No
+TGD_1149,Yes
+TGD_1150,No
+TGD_1151,No
+TGD_1152,No
+TGD_1153,No
+TGD_1154,Yes
+TGD_1155,Yes
+TGD_1156,No
+TGD_1157,No
+TGD_1158,No
+TGD_1159,No
+TGD_1160,No
+TGD_1161,No
+TGD_1162,No
+TGD_1163,No
+TGD_1164,No
+TGD_1165,No
+TGD_1166,No
+TGD_1167,No
+TGD_1168,No
+TGD_1169,No
+TGD_1170,No
+TGD_1171,No
+TGD_1172,No
+TGD_1173,No
+TGD_1174,No
+TGD_1175,No
+TGD_1176,No
+TGD_1177,No
+TGD_1178,No
+TGD_1179,Yes
+TGD_1180,No
+TGD_1181,No
+TGD_1182,Yes
+TGD_1183,No
+TGD_1184,Yes
+TGD_1185,Yes
+TGD_1186,No
+TGD_1187,No
+TGD_1188,No
+TGD_1189,No
+TGD_1190,No
+TGD_1191,No
+TGD_1192,No
+TGD_1193,Yes
+TGD_1194,No
+TGD_1195,No
+TGD_1196,No
+TGD_1197,No
+TGD_1198,No
+TGD_1199,No
+TGD_1200,Yes
+TGD_1201,No
+TGD_1202,Yes
+TGD_1203,Yes
+TGD_1204,No
+TGD_1205,Yes
+TGD_1206,No
+TGD_1207,No
+TGD_1208,Yes
+TGD_1209,Yes
+TGD_1210,No
+TGD_1211,No
+TGD_1212,No
+TGD_1213,No
+TGD_1214,No
+TGD_1215,Yes
+TGD_1216,No
+TGD_1217,No
+TGD_1218,No
+TGD_1219,No
+TGD_1220,No
+TGD_1221,No
+TGD_1222,No
+TGD_1223,No
+TGD_1224,Yes
+TGD_1225,No
+TGD_1226,Yes
+TGD_1227,Yes
+TGD_1228,No
+TGD_1229,No
+TGD_1230,Yes
+TGD_1231,No
+TGD_1232,Yes
+TGD_1233,No
+TGD_1234,No
+TGD_1235,No
+TGD_1236,Yes
+TGD_1237,No
+TGD_1238,No
+TGD_1239,Yes
+TGD_1240,No
+TGD_1241,No
+TGD_1242,No
+TGD_1243,No
+TGD_1244,Yes
+TGD_1245,No
+TGD_1246,No
+TGD_1247,No
+TGD_1248,No
+TGD_1249,No
+TGD_1250,No
+TGD_1251,Yes
+TGD_1252,No
+TGD_1253,No
+TGD_1254,No
+TGD_1255,No
+TGD_1256,Yes
+TGD_1257,Yes
+TGD_1258,No
+TGD_1259,Yes
+TGD_1260,Yes
+TGD_1261,No
+TGD_1262,No
+TGD_1263,Yes
+TGD_1264,No
+TGD_1265,No
+TGD_1266,No
+TGD_1267,No
+TGD_1268,No
+TGD_1269,Yes
+TGD_1270,No
+TGD_1271,No
+TGD_1272,Yes
+TGD_1273,No
+TGD_1274,No
+TGD_1275,Yes
+TGD_1276,No
+TGD_1277,Yes
+TGD_1278,Yes
+TGD_1279,No
+TGD_1280,No
+TGD_1281,Yes
+TGD_1282,No
+TGD_1283,Yes
+TGD_1284,No
+TGD_1285,No
+TGD_1286,No
+TGD_1287,Yes
+TGD_1288,No
+TGD_1289,No
+TGD_1290,Yes
+TGD_1291,No
+TGD_1292,No
+TGD_1293,Yes
+TGD_1294,No
+TGD_1295,No
+TGD_1296,No
+TGD_1297,No
+TGD_1298,Yes
+TGD_1299,Yes
+TGD_1300,No
+TGD_1301,Yes
+TGD_1302,no
+TGD_1303,No
+TGD_1304,No
+TGD_1305,Yes
+TGD_1306,No
+TGD_1307,Yes
+TGD_1308,no
+TGD_1309,No
+TGD_1310,No
+TGD_1311,No
+TGD_1312,No
+TGD_1313,Yes
+TGD_1314,no
+TGD_1315,No
+TGD_1316,No
+TGD_1317,No
+TGD_1318,No
+TGD_1319,No
+TGD_1320,no
+TGD_1321,No
+TGD_1322,No
+TGD_1323,Yes
+TGD_1324,No
+TGD_1325,Yes
+TGD_1326,Yes
+TGD_1327,No
+TGD_1328,No
+TGD_1329,Yes
+TGD_1330,No
+TGD_1331,Yes
+TGD_1332,no
+TGD_1333,No
+TGD_1334,No
+TGD_1335,Yes
+TGD_1336,No
+TGD_1337,No
+TGD_1338,Yes
+TGD_1339,No
+TGD_1340,Yes
+TGD_1341,Yes
+TGD_1342,No
+TGD_1343,No
+TGD_1344,No
+TGD_1345,No
+TGD_1346,Yes
+TGD_1347,Yes
+TGD_1348,No
+TGD_1349,No
+TGD_1350,Yes
+TGD_1351,"Yes, there was a brief silent break between the two tones."
+TGD_1352,"Yes, there is a brief silent break between the two tones."
+TGD_1353,"Yes, there is a brief silent break between the two tones."
+TGD_1354,"Yes, there is a brief silent break between the two tones."
+TGD_1355,"Yes, there was a brief silent break between the two tones."
+TGD_1356,"Yes, there is a brief silent break between the two tones."
+TGD_1357,"Yes, there was a brief silent break between the two tones."
+TGD_1358,"Yes, there is a brief silent break between the two tones."
+TGD_1359,"Yes, there was a brief silent break between the two tones."
+TGD_1360,"Yes, there is a brief silent break between the two tones."
+TGD_1361,"Yes, there was a brief silent break between the two tones."
+TGD_1362,"Yes, there is a brief silent break between the two tones."
+TGD_1363,"Yes, there was a brief silent break between the two tones."
+TGD_1364,"Yes, there is a brief silent break between the two tones."
+TGD_1365,"Yes, there was a brief silent break between the two tones."
+TGD_1366,"Yes, there is a brief silent break between the two tones."
+TGD_1367,"Yes, there was a brief silent break between the two tones."
+TGD_1368,"Yes, there is a brief silent break between the two tones."
+TGD_1369,"Yes, there was a brief silent break between the two tones."
+TGD_1370,"Yes, there is a brief silent break between the two tones."
+TGD_1371,"Yes, there was a brief silent break between the two tones."
+TGD_1372,"Yes, there is a brief silent break between the two tones."
+TGD_1373,"Yes, there is a brief silent break between the two tones."
+TGD_1374,"Yes, there is a brief silent break between the two tones."
+TGD_1375,"Yes, there was a brief silent break between the two tones."
+TGD_1376,"Yes, there is a brief silent break between the two tones."
+TGD_1377,"Yes, there is a brief silent break between the two tones."
+TGD_1378,"Yes, there is a brief silent break between the two tones."
+TGD_1379,"Yes, there was a brief silent break between the two tones."
+TGD_1380,"Yes, there is a brief silent break between the two tones."
+TGD_1381,"Yes, there was a brief silent break between the two tones."
+TGD_1382,Yes
+TGD_1383,"Yes, there was a brief silent break between the two tones."
+TGD_1384,"Yes, there is a brief silent break between the two tones."
+TGD_1385,"Yes, there is a brief silent break between the two tones."
+TGD_1386,"Yes, there is a brief silent break between the two tones."
+TGD_1387,"Yes, there was a brief silent break between the two tones."
+TGD_1388,"Yes, there is a brief silent break between the two tones."
+TGD_1389,"Yes, there is a brief silent break between the two tones."
+TGD_1390,"Yes, there is a brief silent break between the two tones."
+TGD_1391,"Yes, there was a brief silent break between the two tones."
+TGD_1392,"Yes, there is a brief silent break between the two tones."
+TGD_1393,"Yes, there was a brief silent break between the two tones."
+TGD_1394,"Yes, there is a brief silent break between the two tones."
+TGD_1395,"Yes, there was a brief silent break between the two tones."
+TGD_1396,"Yes, there is a brief silent break between the two tones."
+TGD_1397,"Yes, there is a brief silent break between the two tones."
+TGD_1398,"Yes, there is a brief silent break between the two tones."
+TGD_1399,"Yes, there was a brief silent break between the two tones."
+TGD_1400,"Yes, there is a brief silent break between the two tones."
+TGD_1401,"Yes, there is a brief silent break between the two tones."
+TGD_1402,"Yes, there is a brief silent break between the two tones."
+TGD_1403,"Yes, there was a brief silent break between the two tones."
+TGD_1404,"Yes, there is a brief silent break between the two tones."
+TGD_1405,"Yes, there was a brief silent break between the two tones."
+TGD_1406,"Yes, there is a brief silent break between the two tones."
+TGD_1407,"Yes, there is a brief silent break between the two tones."
+TGD_1408,"Yes, there is a brief silent break between the two tones."
+TGD_1409,"Yes, there was a brief silent break between the two tones."
+TGD_1410,"Yes, there is a brief silent break between the two tones."
+TGD_1411,"Yes, there is a brief silent break between the two tones."
+TGD_1412,"Yes, there is a brief silent break between the two tones."
+TGD_1413,"Yes, there was a brief silent break between the two tones."
+TGD_1414,"Yes, there is a brief silent break between the two tones."
+TGD_1415,"Yes, there was a brief silent break between the two tones."
+TGD_1416,"Yes, there is a brief silent break between the two tones."
+TGD_1417,"Yes, there was a brief silent break between the two tones."
+TGD_1418,"Yes, there is a brief silent break between the two tones."
+TGD_1419,"Yes, there was a brief silent break between the two tones."
+TGD_1420,"Yes, there is a brief silent break between the two tones."
+TGD_1421,"Yes, there was a brief silent break between the two tones."
+TGD_1422,"Yes, there is a brief silent break between the two tones."
+TGD_1423,"Yes, there was a brief silent break between the two tones."
+TGD_1424,"Yes, there is a brief silent break between the two tones."
+TGD_1425,"Yes, there is a brief silent break between the two tones."
+TGD_1426,"Yes, there is a brief silent break between the two tones."
+TGD_1427,"Yes, there was a brief silent break between the two tones."
+TGD_1428,"Yes, there is a brief silent break between the two tones."
+TGD_1429,"Yes, there was a brief silent break between the two tones."
+TGD_1430,"Yes, there is a brief silent break between the two tones."
+TGD_1431,"Yes, there was a brief silent break between the two tones."
+TGD_1432,"Yes, there is a brief silent break between the two tones."
+TGD_1433,"Yes, there was a brief silent break between the two tones."
+TGD_1434,"Yes, there is a brief silent break between the two tones."
+TGD_1435,"Yes, there was a brief silent break between the two tones."
+TGD_1436,"Yes, there is a brief silent break between the two tones."
+TGD_1437,"Yes, there is a brief silent break between the two tones."
+TGD_1438,"Yes, there is a brief silent break between the two tones."
+TGD_1439,"Yes, there was a brief silent break between the two tones."
+TGD_1440,"Yes, there is a brief silent break between the two tones."
+TGD_1441,"Yes, there was a brief silent break between the two tones."
+TGD_1442,"Yes, there is a brief silent break between the two tones."
+TGD_1443,"Yes, there was a brief silent break between the two tones."
+TGD_1444,"Yes, there is a brief silent break between the two tones."
+TGD_1445,"Yes, there was a brief silent break between the two tones."
+TGD_1446,"Yes, there is a brief silent break between the two tones."
+TGD_1447,"Yes, there was a brief silent break between the two tones."
+TGD_1448,"Yes, there is a brief silent break between the two tones."
+TGD_1449,"Yes, there was a brief silent break between the two tones."
+TGD_1450,"Yes, there is a brief silent break between the two tones."
+TGD_1451,"Yes, there was a brief silent break between the two tones."
+TGD_1452,"Yes, there is a brief silent break between the two tones."
+TGD_1453,"Yes, there was a brief silent break between the two tones."
+TGD_1454,"Yes, there is a brief silent break between the two tones."
+TGD_1455,"Yes, there was a brief silent break between the two tones."
+TGD_1456,"Yes, there is a brief silent break between the two tones."
+TGD_1457,"Yes, there was a brief silent break between the two tones."
+TGD_1458,"Yes, there is a brief silent break between the two tones."
+TGD_1459,"Yes, there was a brief silent break between the two tones."
+TGD_1460,"Yes, there is a brief silent break between the two tones."
+TGD_1461,"Yes, there was a brief silent break between the two tones."
+TGD_1462,"Yes, there is a brief silent break between the two tones."
+TGD_1463,"Yes, there was a brief silent break between the two tones."
+TGD_1464,"Yes, there is a brief silent break between the two tones."
+TGD_1465,"Yes, there was a brief silent break between the two tones."
+TGD_1466,Yes
+TGD_1467,"Yes, there was a brief silent break between the two tones."
+TGD_1468,"Yes, there is a brief silent break between the two tones."
+TGD_1469,"Yes, there is a brief silent break between the two tones."
+TGD_1470,"Yes, there is a brief silent break between the two tones."
+TGD_1471,"Yes, there is a brief silent break between the two tones."
+TGD_1472,"Yes, there is a brief silent break between the two tones."
+TGD_1473,"Yes, there is a brief silent break between the two tones."
+TGD_1474,"Yes, there is a brief silent break between the two tones."
+TGD_1475,"Yes, there was a brief silent break between the two tones."
+TGD_1476,"Yes, there is a brief silent break between the two tones."
+TGD_1477,"Yes, there was a brief silent break between the two tones."
+TGD_1478,"Yes, there is a brief silent break between the two tones."
+TGD_1479,"Yes, there was a brief silent break between the two tones."
+TGD_1480,"Yes, there is a brief silent break between the two tones."
+TGD_1481,"Yes, there was a brief silent break between the two tones."
+TGD_1482,"Yes, there is a brief silent break between the two tones."
+TGD_1483,"Yes, there was a brief silent break between the two tones."
+TGD_1484,"Yes, there is a brief silent break between the two tones."
+TGD_1485,"Yes, there was a brief silent break between the two tones."
+TGD_1486,"Yes, there is a brief silent break between the two tones."
+TGD_1487,"Yes, there was a brief silent break between the two tones."
+TGD_1488,"Yes, there is a brief silent break between the two tones."
+TGD_1489,"Yes, there was a brief silent break between the two tones."
+TGD_1490,"Yes, there is a brief silent break between the two tones."
+TGD_1491,"Yes, there is a brief silent break between the two tones."
+TGD_1492,"Yes, there is a brief silent break between the two tones."
+TGD_1493,"Yes, there was a brief silent break between the two tones."
+TGD_1494,"Yes, there is a brief silent break between the two tones."
+TGD_1495,"Yes, there was a brief silent break between the two tones."
+TGD_1496,"Yes, there is a brief silent break between the two tones."
+TGD_1497,"Yes, there was a brief silent break between the two tones."
+TGD_1498,"Yes, there is a brief silent break between the two tones."
+TGD_1499,"Yes, there was a brief silent break between the two tones."
+TGD_1500,"Yes, there is a brief silent break between the two tones."
+TGD_1501,"Yes, there was a brief silent break between the two tones."
+TGD_1502,"Yes, there is a brief silent break between the two tones."
+TGD_1503,"Yes, there is a brief silent break between the two tones."
+TGD_1504,"Yes, there is a brief silent break between the two tones."
+TGD_1505,"Yes, there was a brief silent break between the two tones."
+TGD_1506,"Yes, there is a brief silent break between the two tones."
+TGD_1507,"Yes, there was a brief silent break between the two tones."
+TGD_1508,"Yes, there is a brief silent break between the two tones."
+TGD_1509,"Yes, there was a brief silent break between the two tones."
+TGD_1510,"Yes, there is a brief silent break between the two tones."
+TGD_1511,"Yes, there was a brief silent break between the two tones."
+TGD_1512,"Yes, there is a brief silent break between the two tones."
+TGD_1513,"Yes, there was a brief silent break between the two tones."
+TGD_1514,Yes
+TGD_1515,"Yes, there was a brief silent break between the two tones."
+TGD_1516,"Yes, there is a brief silent break between the two tones."
+TGD_1517,"Yes, there is a brief silent break between the two tones."
+TGD_1518,"Yes, there is a brief silent break between the two tones."
+TGD_1519,"Yes, there was a brief silent break between the two tones."
+TGD_1520,"Yes, there is a brief silent break between the two tones."
+TGD_1521,"Yes, there was a brief silent break between the two tones."
+TGD_1522,"Yes, there is a brief silent break between the two tones."
+TGD_1523,"Yes, there is a brief silent break between the two tones."
+TGD_1524,"Yes, there is a brief silent break between the two tones."
+TGD_1525,"Yes, there was a brief silent break between the two tones."
+TGD_1526,"Yes, there is a brief silent break between the two tones."
+TGD_1527,"Yes, there was a brief silent break between the two tones."
+TGD_1528,"Yes, there is a brief silent break between the two tones."
+TGD_1529,"Yes, there was a brief silent break between the two tones."
+TGD_1530,"Yes, there is a brief silent break between the two tones."
+TGD_1531,"Yes, there was a brief silent break between the two tones."
+TGD_1532,"Yes, there is a brief silent break between the two tones."
+TGD_1533,"Yes, there was a brief silent break between the two tones."
+TGD_1534,"Yes, there is a brief silent break between the two tones."
+TGD_1535,"Yes, there was a brief silent break between the two tones."
+TGD_1536,Yes
+TGD_1537,"Yes, there was a brief silent break between the two tones."
+TGD_1538,"Yes, there is a brief silent break between the two tones."
+TGD_1539,"Yes, there is a brief silent break between the two tones."
+TGD_1540,"Yes, there is a brief silent break between the two tones."
+TGD_1541,"Yes, there is a brief silent break between the two tones."
+TGD_1542,"Yes, there is a brief silent break between the two tones."
+TGD_1543,"Yes, there was a brief silent break between the two tones."
+TGD_1544,"Yes, there is a brief silent break between the two tones."
+TGD_1545,"Yes, there is a brief silent break between the two tones."
+TGD_1546,"Yes, there is a brief silent break between the two tones."
+TGD_1547,"Yes, there was a brief silent break between the two tones."
+TGD_1548,"Yes, there is a brief silent break between the two tones."
+TGD_1549,"Yes, there was a brief silent break between the two tones."
+TGD_1550,"Yes, there is a brief silent break between the two tones."
+TGD_1551,"Yes, there was a brief silent break between the two tones."
+TGD_1552,"Yes, there is a brief silent break between the two tones."
+TGD_1553,"Yes, there was a brief silent break between the two tones."
+TGD_1554,"Yes, there is a brief silent break between the two tones."
+TGD_1555,"Yes, there was a brief silent break between the two tones."
+TGD_1556,"Yes, there is a brief silent break between the two tones."
+TGD_1557,"Yes, there was a brief silent break between the two tones."
+TGD_1558,"Yes, there is a brief silent break between the two tones."
+TGD_1559,"Yes, there is a brief silent break between the two tones."
+TGD_1560,"Yes, there is a brief silent break between the two tones."
+TGD_1561,"Yes, there was a brief silent break between the two tones."
+TGD_1562,"Yes, there is a brief silent break between the two tones."
+TGD_1563,"Yes, there is a brief silent break between the two tones."
+TGD_1564,"Yes, there is a brief silent break between the two tones."
+TGD_1565,"Yes, there was a brief silent break between the two tones."
+TGD_1566,"Yes, there is a brief silent break between the two tones."
+TGD_1567,"Yes, there was a brief silent break between the two tones."
+TGD_1568,"Yes, there is a brief silent break between the two tones."
+TGD_1569,"Yes, there is a brief silent break between the two tones."
+TGD_1570,"Yes, there is a brief silent break between the two tones."
+TGD_1571,"Yes, there is a brief silent break between the two tones."
+TGD_1572,"Yes, there is a brief silent break between the two tones."
+TGD_1573,"Yes, there is a brief silent break between the two tones."
+TGD_1574,"Yes, there is a brief silent break between the two tones."
+TGD_1575,"Yes, there is a brief silent break between the two tones."
+TGD_1576,"Yes, there is a brief silent break between the two tones."
+TGD_1577,"Yes, there is a brief silent break between the two tones."
+TGD_1578,"Yes, there is a brief silent break between the two tones."
+TGD_1579,"Yes, there was a brief silent break between the two tones."
+TGD_1580,"Yes, there is a brief silent break between the two tones."
+TGD_1581,"Yes, there was a brief silent break between the two tones."
+TGD_1582,"Yes, there is a brief silent break between the two tones."
+TGD_1583,"Yes, there was a brief silent break between the two tones."
+TGD_1584,"Yes, there is a brief silent break between the two tones."
+TGD_1585,"Yes, there was a brief silent break between the two tones."
+TGD_1586,"Yes, there is a brief silent break between the two tones."
+TGD_1587,"Yes, there was a brief silent break between the two tones."
+TGD_1588,"Yes, there is a brief silent break between the two tones."
+TGD_1589,"Yes, there was a brief silent break between the two tones."
+TGD_1590,"Yes, there is a brief silent break between the two tones."
+TGD_1591,"Yes, there was a brief silent break between the two tones."
+TGD_1592,"Yes, there is a brief silent break between the two tones."
+TGD_1593,"Yes, there was a brief silent break between the two tones."
+TGD_1594,"Yes, there is a brief silent break between the two tones."
+TGD_1595,"Yes, there is a brief silent break between the two tones."
+TGD_1596,"Yes, there is a brief silent break between the two tones."
+TGD_1597,"Yes, there was a brief silent break between the two tones."
+TGD_1598,"Yes, there is a brief silent break between the two tones."
+TGD_1599,"Yes, there was a brief silent break between the two tones."
+TGD_1600,"Yes, there is a brief silent break between the two tones."
+TGD_1601,"Yes, there was a brief silent break between the two tones."
+TGD_1602,"Yes, there is a brief silent break between the two tones."
+TGD_1603,"Yes, there was a brief silent break between the two tones."
+TGD_1604,"Yes, there is a brief silent break between the two tones."
+TGD_1605,"Yes, there is a brief silent break between the two tones."
+TGD_1606,"Yes, there is a brief silent break between the two tones."
+TGD_1607,"Yes, there was a brief silent break between the two tones."
+TGD_1608,"Yes, there is a brief silent break between the two tones."
+TGD_1609,"Yes, there was a brief silent break between the two tones."
+TGD_1610,"Yes, there is a brief silent break between the two tones."
+TGD_1611,"Yes, there was a brief silent break between the two tones."
+TGD_1612,"Yes, there is a brief silent break between the two tones."
+TGD_1613,"Yes, there is a brief silent break between the two tones."
+TGD_1614,"Yes, there is a brief silent break between the two tones."
+TGD_1615,"Yes, there was a brief silent break between the two tones."
+TGD_1616,"Yes, there is a brief silent break between the two tones."
+TGD_1617,"Yes, there is a brief silent break between the two tones."
+TGD_1618,"Yes, there is a brief silent break between the two tones."
+TGD_1619,"Yes, there is a brief silent break between the two tones."
+TGD_1620,"Yes, there is a brief silent break between the two tones."
+TGD_1621,"Yes, there was a brief silent break between the two tones."
+TGD_1622,"Yes, there is a brief silent break between the two tones."
+TGD_1623,"Yes, there is a brief silent break between the two tones."
+TGD_1624,"Yes, there is a brief silent break between the two tones."
+TGD_1625,"Yes, there was a brief silent break between the two tones."
+TGD_1626,"Yes, there is a brief silent break between the two tones."
+TGD_1627,"Yes, there is a brief silent break between the two tones."
+TGD_1628,"Yes, there is a brief silent break between the two tones."
+TGD_1629,"Yes, there is a brief silent break between the two tones."
+TGD_1630,"Yes, there is a brief silent break between the two tones."
+TGD_1631,"Yes, there was a brief silent break between the two tones."
+TGD_1632,"Yes, there is a brief silent break between the two tones."
+TGD_1633,"Yes, there was a brief silent break between the two tones."
+TGD_1634,"Yes, there is a brief silent break between the two tones."
+TGD_1635,"Yes, there was a brief silent break between the two tones."
+TGD_1636,"Yes, there is a brief silent break between the two tones."
+TGD_1637,"Yes, there was a brief silent break between the two tones."
+TGD_1638,"Yes, there is a brief silent break between the two tones."
+TGD_1639,"Yes, there was a brief silent break between the two tones."
+TGD_1640,"Yes, there is a brief silent break between the two tones."
+TGD_1641,"Yes, there was a brief silent break between the two tones."
+TGD_1642,"Yes, there is a brief silent break between the two tones."
+TGD_1643,"Yes, there was a brief silent break between the two tones."
+TGD_1644,"Yes, there is a brief silent break between the two tones."
+TGD_1645,"Yes, there is a brief silent break between the two tones."
+TGD_1646,"Yes, there is a brief silent break between the two tones."
+TGD_1647,"Yes, there was a brief silent break between the two tones."
+TGD_1648,"Yes, there is a brief silent break between the two tones."
+TGD_1649,"Yes, there was a brief silent break between the two tones."
+TGD_1650,"Yes, there is a brief silent break between the two tones."
+TGD_1651,"Yes, there is a brief silent break between the two tones."
+TGD_1652,"Yes, there is a brief silent break between the two tones."
+TGD_1653,"Yes, there was a brief silent break between the two tones."
+TGD_1654,"Yes, there is a brief silent break between the two tones."
+TGD_1655,"Yes, there is a brief silent break between the two tones."
+TGD_1656,"Yes, there is a brief silent break between the two tones."
+TGD_1657,"Yes, there was a brief silent break between the two tones."
+TGD_1658,"Yes, there is a brief silent break between the two tones."
+TGD_1659,"Yes, there was a brief silent break between the two tones."
+TGD_1660,"Yes, there is a brief silent break between the two tones."
+TGD_1661,"Yes, there was a brief silent break between the two tones."
+TGD_1662,"Yes, there is a brief silent break between the two tones."
+TGD_1663,"Yes, there was a brief silent break between the two tones."
+TGD_1664,"Yes, there is a brief silent break between the two tones."
+TGD_1665,"Yes, there was a brief silent break between the two tones."
+TGD_1666,"Yes, there is a brief silent break between the two tones."
+TGD_1667,"Yes, there is a brief silent break between the two tones."
+TGD_1668,"Yes, there is a brief silent break between the two tones."
+TGD_1669,"Yes, there is a brief silent break between the two tones."
+TGD_1670,"Yes, there is a brief silent break between the two tones."
+TGD_1671,"Yes, there was a brief silent break between the two tones."
+TGD_1672,"Yes, there is a brief silent break between the two tones."
+TGD_1673,"Yes, there was a brief silent break between the two tones."
+TGD_1674,"Yes, there is a brief silent break between the two tones."
+TGD_1675,"Yes, there was a brief silent break between the two tones."
+TGD_1676,"Yes, there is a brief silent break between the two tones."
+TGD_1677,"Yes, there was a brief silent break between the two tones."
+TGD_1678,"Yes, there is a brief silent break between the two tones."
+TGD_1679,"Yes, there is a brief silent break between the two tones."
+TGD_1680,"Yes, there is a brief silent break between the two tones."
+TGD_1681,"Yes, there was a brief silent break between the two tones."
+TGD_1682,"Yes, there is a brief silent break between the two tones."
+TGD_1683,"Yes, there was a brief silent break between the two tones."
+TGD_1684,"Yes, there is a brief silent break between the two tones."
+TGD_1685,"Yes, there was a brief silent break between the two tones."
+TGD_1686,"Yes, there is a brief silent break between the two tones."
+TGD_1687,"Yes, there was a brief silent break between the two tones."
+TGD_1688,"Yes, there is a brief silent break between the two tones."
+TGD_1689,"Yes, there is a brief silent break between the two tones."
+TGD_1690,"Yes, there is a brief silent break between the two tones."
+TGD_1691,"Yes, there was a brief silent break between the two tones."
+TGD_1692,"Yes, there is a brief silent break between the two tones."
+TGD_1693,"Yes, there was a brief silent break between the two tones."
+TGD_1694,"Yes, there is a brief silent break between the two tones."
+TGD_1695,"Yes, there was a brief silent break between the two tones."
+TGD_1696,"Yes, there is a brief silent break between the two tones."
+TGD_1697,"Yes, there was a brief silent break between the two tones."
+TGD_1698,"Yes, there is a brief silent break between the two tones."
+TGD_1699,"Yes, there is a brief silent break between the two tones."
+TGD_1700,"Yes, there is a brief silent break between the two tones."
+TGD_1701,"Yes, there is a brief silent break between the two tones."
+TGD_1702,"Yes, there is a brief silent break between the two tones."
+TGD_1703,"Yes, there is a brief silent break between the two tones."
+TGD_1704,"Yes, there is a brief silent break between the two tones."
+TGD_1705,"Yes, there is a brief silent break between the two tones."
+TGD_1706,"Yes, there is a brief silent break between the two tones."
+TGD_1707,"Yes, there was a brief silent break between the two tones."
+TGD_1708,"Yes, there is a brief silent break between the two tones."
+TGD_1709,"Yes, there was a brief silent break between the two tones."
+TGD_1710,Yes
+TGD_1711,"Yes, there was a brief silent break between the two tones."
+TGD_1712,"Yes, there is a brief silent break between the two tones."
+TGD_1713,"Yes, there was a brief silent break between the two tones."
+TGD_1714,"Yes, there is a brief silent break between the two tones."
+TGD_1715,"Yes, there is a brief silent break between the two tones."
+TGD_1716,"Yes, there is a brief silent break between the two tones."
+TGD_1717,"Yes, there was a brief silent break between the two tones."
+TGD_1718,"Yes, there is a brief silent break between the two tones."
+TGD_1719,"Yes, there was a brief silent break between the two tones."
+TGD_1720,"Yes, there is a brief silent break between the two tones."
+TGD_1721,"Yes, there was a brief silent break between the two tones."
+TGD_1722,Yes
+TGD_1723,"Yes, there was a brief silent break between the two tones."
+TGD_1724,"Yes, there is a brief silent break between the two tones."
+TGD_1725,"Yes, there is a brief silent break between the two tones."
+TGD_1726,"Yes, there is a brief silent break between the two tones."
+TGD_1727,"Yes, there is a brief silent break between the two tones."
+TGD_1728,"Yes, there is a brief silent break between the two tones."
+TGD_1729,"Yes, there was a brief silent break between the two tones."
+TGD_1730,"Yes, there is a brief silent break between the two tones."
+TGD_1731,"Yes, there is a brief silent break between the two tones."
+TGD_1732,"Yes, there is a brief silent break between the two tones."
+TGD_1733,"Yes, there was a brief silent break between the two tones."
+TGD_1734,"Yes, there is a brief silent break between the two tones."
+TGD_1735,"Yes, there is a brief silent break between the two tones."
+TGD_1736,"Yes, there is a brief silent break between the two tones."
+TGD_1737,"Yes, there was a brief silent break between the two tones."
+TGD_1738,"Yes, there is a brief silent break between the two tones."
+TGD_1739,"Yes, there was a brief silent break between the two tones."
+TGD_1740,"Yes, there is a brief silent break between the two tones."
+TGD_1741,"Yes, there is a brief silent break between the two tones."
+TGD_1742,"Yes, there is a brief silent break between the two tones."
+TGD_1743,"Yes, there was a brief silent break between the two tones."
+TGD_1744,"Yes, there is a brief silent break between the two tones."
+TGD_1745,"Yes, there was a brief silent break between the two tones."
+TGD_1746,"Yes, there is a brief silent break between the two tones."
+TGD_1747,"Yes, there is a brief silent break between the two tones."
+TGD_1748,"Yes, there is a brief silent break between the two tones."
+TGD_1749,"Yes, there was a brief silent break between the two tones."
+TGD_1750,"Yes, there is a brief silent break between the two tones."
+TGD_1751,"Yes, there was a brief silent break between the two tones."
+TGD_1752,"Yes, there is a brief silent break between the two tones."
+TGD_1753,"Yes, there was a brief silent break between the two tones."
+TGD_1754,"Yes, there is a brief silent break between the two tones."
+TGD_1755,"Yes, there was a brief silent break between the two tones."
+TGD_1756,"Yes, there is a brief silent break between the two tones."
+TGD_1757,"Yes, there is a brief silent break between the two tones."
+TGD_1758,"Yes, there is a brief silent break between the two tones."
+TGD_1759,"Yes, there was a brief silent break between the two tones."
+TGD_1760,"Yes, there is a brief silent break between the two tones."
+TGD_1761,"Yes, there is a brief silent break between the two tones."
+TGD_1762,"Yes, there is a brief silent break between the two tones."
+TGD_1763,"Yes, there was a brief silent break between the two tones."
+TGD_1764,"Yes, there is a brief silent break between the two tones."
+TGD_1765,"Yes, there is a brief silent break between the two tones."
+TGD_1766,"Yes, there is a brief silent break between the two tones."
+TGD_1767,"Yes, there was a brief silent break between the two tones."
+TGD_1768,"Yes, there is a brief silent break between the two tones."
+TGD_1769,"Yes, there is a brief silent break between the two tones."
+TGD_1770,"Yes, there is a brief silent break between the two tones."
+TGD_1771,"Yes, there was a brief silent break between the two tones."
+TGD_1772,"Yes, there is a brief silent break between the two tones."
+TGD_1773,"Yes, there is a brief silent break between the two tones."
+TGD_1774,"Yes, there is a brief silent break between the two tones."
+TGD_1775,"Yes, there is a brief silent break between the two tones."
+TGD_1776,"Yes, there is a brief silent break between the two tones."
+TGD_1777,"Yes, there is a brief silent break between the two tones."
+TGD_1778,"Yes, there is a brief silent break between the two tones."
+TGD_1779,"Yes, there is a brief silent break between the two tones."
+TGD_1780,"Yes, there is a brief silent break between the two tones."
+TGD_1781,"Yes, there was a brief silent break between the two tones."
+TGD_1782,"Yes, there is a brief silent break between the two tones."
+TGD_1783,"Yes, there was a brief silent break between the two tones."
+TGD_1784,"Yes, there is a brief silent break between the two tones."
+TGD_1785,"Yes, there was a brief silent break between the two tones."
+TGD_1786,"Yes, there is a brief silent break between the two tones."
+TGD_1787,"Yes, there was a brief silent break between the two tones."
+TGD_1788,"Yes, there is a brief silent break between the two tones."
+TGD_1789,"Yes, there is a brief silent break between the two tones."
+TGD_1790,"Yes, there is a brief silent break between the two tones."
+TGD_1791,"Yes, there was a brief silent break between the two tones."
+TGD_1792,"Yes, there is a brief silent break between the two tones."
+TGD_1793,"Yes, there is a brief silent break between the two tones."
+TGD_1794,"Yes, there is a brief silent break between the two tones."
+TGD_1795,"Yes, there was a brief silent break between the two tones."
+TGD_1796,"Yes, there is a brief silent break between the two tones."
+TGD_1797,"Yes, there was a brief silent break between the two tones."
+TGD_1798,"Yes, there is a brief silent break between the two tones."
+TGD_1799,"Yes, there is a brief silent break between the two tones."
+TGD_1800,"Yes, there is a brief silent break between the two tones."
+TGD_1801,"Yes, there was a brief silent break between the two tones."
+TGD_1802,"Yes, there is a brief silent break between the two tones."
+TGD_1803,"Yes, there was a brief silent break between the two tones."
+TGD_1804,"Yes, there is a brief silent break between the two tones."
+TGD_1805,"Yes, there is a brief silent break between the two tones."
+TGD_1806,"Yes, there is a brief silent break between the two tones."
+TGD_1807,"Yes, there was a brief silent break between the two tones."
+TGD_1808,"Yes, there is a brief silent break between the two tones."
+TGD_1809,"Yes, there was a brief silent break between the two tones."
+TGD_1810,"Yes, there is a brief silent break between the two tones."
+TGD_1811,"Yes, there is a brief silent break between the two tones."
+TGD_1812,"Yes, there is a brief silent break between the two tones."
+TGD_1813,"Yes, there was a brief silent break between the two tones."
+TGD_1814,"Yes, there is a brief silent break between the two tones."
+TGD_1815,"Yes, there is a brief silent break between the two tones."
+TGD_1816,"Yes, there is a brief silent break between the two tones."
+TGD_1817,"Yes, there is a brief silent break between the two tones."
+TGD_1818,"Yes, there is a brief silent break between the two tones."
+TGD_1819,"Yes, there was a brief silent break between the two tones."
+TGD_1820,"Yes, there is a brief silent break between the two tones."
+TGD_1821,"Yes, there was a brief silent break between the two tones."
+TGD_1822,"Yes, there is a brief silent break between the two tones."
+TGD_1823,"Yes, there is a brief silent break between the two tones."
+TGD_1824,"Yes, there is a brief silent break between the two tones."
+TGD_1825,"Yes, there was a brief silent break between the two tones."
+TGD_1826,Yes
+TGD_1827,"Yes, there was a brief silent break between the two tones."
+TGD_1828,"Yes, there is a brief silent break between the two tones."
+TGD_1829,"Yes, there is a brief silent break between the two tones."
+TGD_1830,"Yes, there is a brief silent break between the two tones."
+TGD_1831,"Yes, there is a brief silent break between the two tones."
+TGD_1832,"Yes, there is a brief silent break between the two tones."
+TGD_1833,"Yes, there was a brief silent break between the two tones."
+TGD_1834,Yes
+TGD_1835,"Yes, there was a brief silent break between the two tones."
+TGD_1836,"Yes, there is a brief silent break between the two tones."
+TGD_1837,"Yes, there was a brief silent break between the two tones."
+TGD_1838,"Yes, there is a brief silent break between the two tones."
+TGD_1839,"Yes, there was a brief silent break between the two tones."
+TGD_1840,"Yes, there is a brief silent break between the two tones."
+TGD_1841,"Yes, there was a brief silent break between the two tones."
+TGD_1842,"Yes, there is a brief silent break between the two tones."
+TGD_1843,"Yes, there was a brief silent break between the two tones."
+TGD_1844,"Yes, there is a brief silent break between the two tones."
+TGD_1845,"Yes, there is a brief silent break between the two tones."
+TGD_1846,"Yes, there is a brief silent break between the two tones."
+TGD_1847,"Yes, there was a brief silent break between the two tones."
+TGD_1848,"Yes, there is a brief silent break between the two tones."
+TGD_1849,"Yes, there was a brief silent break between the two tones."
+TGD_1850,"Yes, there is a brief silent break between the two tones."
+TGD_1851,"Yes, there is a brief silent break between the two tones."
+TGD_1852,"Yes, there is a brief silent break between the two tones."
+TGD_1853,"Yes, there was a brief silent break between the two tones."
+TGD_1854,"Yes, there is a brief silent break between the two tones."
+TGD_1855,"Yes, there was a brief silent break between the two tones."
+TGD_1856,"Yes, there is a brief silent break between the two tones."
+TGD_1857,"Yes, there was a brief silent break between the two tones."
+TGD_1858,"Yes, there is a brief silent break between the two tones."
+TGD_1859,"Yes, there was a brief silent break between the two tones."
+TGD_1860,"Yes, there is a brief silent break between the two tones."
+TGD_1861,"Yes, there was a brief silent break between the two tones."
+TGD_1862,"Yes, there is a brief silent break between the two tones."
+TGD_1863,"Yes, there was a brief silent break between the two tones."
+TGD_1864,"Yes, there is a brief silent break between the two tones."
+TGD_1865,"Yes, there was a brief silent break between the two tones."
+TGD_1866,"Yes, there is a brief silent break between the two tones."
+TGD_1867,"Yes, there was a brief silent break between the two tones."
+TGD_1868,"Yes, there is a brief silent break between the two tones."
+TGD_1869,"Yes, there was a brief silent break between the two tones."
+TGD_1870,"Yes, there is a brief silent break between the two tones."
+TGD_1871,"Yes, there is a brief silent break between the two tones."
+TGD_1872,"Yes, there is a brief silent break between the two tones."
+TGD_1873,"Yes, there was a brief silent break between the two tones."
+TGD_1874,"Yes, there is a brief silent break between the two tones."
+TGD_1875,"Yes, there is a brief silent break between the two tones."
+TGD_1876,"Yes, there is a brief silent break between the two tones."
+TGD_1877,"Yes, there is a brief silent break between the two tones."
+TGD_1878,"Yes, there is a brief silent break between the two tones."
+TGD_1879,"Yes, there was a brief silent break between the two tones."
+TGD_1880,"Yes, there is a brief silent break between the two tones."
+TGD_1881,"Yes, there was a brief silent break between the two tones."
+TGD_1882,"Yes, there is a brief silent break between the two tones."
+TGD_1883,"Yes, there is a brief silent break between the two tones."
+TGD_1884,"Yes, there is a brief silent break between the two tones."
+TGD_1885,"Yes, there is a brief silent break between the two tones."
+TGD_1886,"Yes, there is a brief silent break between the two tones."
+TGD_1887,"Yes, there is a brief silent break between the two tones."
+TGD_1888,"Yes, there is a brief silent break between the two tones."
+TGD_1889,"Yes, there was a brief silent break between the two tones."
+TGD_1890,"Yes, there is a brief silent break between the two tones."

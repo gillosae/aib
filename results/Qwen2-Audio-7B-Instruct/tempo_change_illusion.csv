@@ -1,0 +1,1434 @@
+stimulus_id,model_answer
+TC_0001,It seemed to stay steady.
+TC_0002,It seemed to stay steady.
+TC_0003,It seemed to stay steady.
+TC_0004,It seemed to stay steady.
+TC_0005,It seemed to stay steady.
+TC_0006,It remained steady.
+TC_0007,It seemed to stay steady.
+TC_0008,It seemed to stay steady.
+TC_0009,It seemed to stay steady.
+TC_0010,It seemed to stay steady.
+TC_0011,It seemed to stay steady.
+TC_0012,It remained steady.
+TC_0013,It seemed to have a constant speed.
+TC_0014,"It seemed to have a constant tempo, but there might be variations in pitch or volume."
+TC_0015,"It seemed to have a constant tempo, but there might have been variations in pitch or volume."
+TC_0016,It seemed to stay steady.
+TC_0017,It seemed to stay steady.
+TC_0018,It seemed to stay steady.
+TC_0019,It seemed to stay steady.
+TC_0020,It seemed to stay steady.
+TC_0021,It seemed to stay steady.
+TC_0022,It seemed to get faster.
+TC_0023,"It did not seem to change, it was steady."
+TC_0024,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_0025,It seemed to get faster.
+TC_0026,It did not seem to change; it was steady.
+TC_0027,It seemed to get faster.
+TC_0028,It seemed to be faster initially and then slower.
+TC_0029,"It did not seem to change, it was steady."
+TC_0030,It seemed to have a steady pace.
+TC_0031,It seemed to have a steady pace but with variations.
+TC_0032,It did not seem to change; the rhythm was steady.
+TC_0033,It seemed to be steady.
+TC_0034,It seemed to be steady.
+TC_0035,It seemed to be steady.
+TC_0036,It seemed to be steady.
+TC_0037,It seemed to get faster.
+TC_0038,It seemed to get slower.
+TC_0039,It seemed to stay steady.
+TC_0040,It seemed to stay steady.
+TC_0041,It seemed to get faster.
+TC_0042,It seemed to get faster.
+TC_0043,It seemed to get faster.
+TC_0044,It seemed to stay steady.
+TC_0045,It seemed to stay steady.
+TC_0046,It seemed to stay steady.
+TC_0047,It seemed to stay steady.
+TC_0048,It seemed to get faster.
+TC_0049,It seemed to get slower.
+TC_0050,"The speed of the rhythm seemed to increase over time, making it feel faster."
+TC_0051,It seemed to have a constant speed.
+TC_0052,It seemed to stay steady.
+TC_0053,It seemed to get slower.
+TC_0054,It seemed to get faster.
+TC_0055,It seemed to stay steady.
+TC_0056,It seemed to stay steady.
+TC_0057,It seemed to stay steady.
+TC_0058,It seemed to get faster.
+TC_0059,It seemed to be steady.
+TC_0060,It seemed to get faster.
+TC_0061,It seemed to get faster.
+TC_0062,It did not appear to change; the rhythm was steady.
+TC_0063,It seemed to get faster and then slower.
+TC_0064,"It did not seem to change, it was a consistent slow tempo."
+TC_0065,It did not specify changes in speed but rather maintained a consistent rhythm.
+TC_0066,It seemed to be steady.
+TC_0067,It seemed to be steady.
+TC_0068,It seemed to be steady.
+TC_0069,"It seemed to have a repetitive pattern, suggesting it was steady."
+TC_0070,It seemed to be steady.
+TC_0071,"It did not change, it remained steady at a fast pace."
+TC_0072,"It did not seem to change, the rhythm remained steady."
+TC_0073,It seemed to be steady.
+TC_0074,"It seemed to have a varying speed, starting fast and then slowing down."
+TC_0075,It seemed to be getting faster.
+TC_0076,It seemed to stay steady.
+TC_0077,It seemed to stay steady.
+TC_0078,It seemed to have a steady tempo.
+TC_0079,It seemed to have a steady tempo.
+TC_0080,It seemed to stay steady.
+TC_0081,It seemed to stay steady.
+TC_0082,It seemed to stay steady.
+TC_0083,It seemed to stay steady.
+TC_0084,It seemed to stay steady.
+TC_0085,It seemed to stay steady.
+TC_0086,It seemed to stay steady.
+TC_0087,It seemed to stay steady.
+TC_0088,It seemed to be steady.
+TC_0089,It seemed to stay steady.
+TC_0090,It seemed to have a steady speed.
+TC_0091,It remained steady.
+TC_0092,It seemed to stay steady.
+TC_0093,It seemed to stay steady.
+TC_0094,It seemed to slow down.
+TC_0095,"It seemed to have a repetitive pattern which might indicate a steady speed, but the description also notes variations in volume and pitch, suggesting some changes in intensity."
+TC_0096,It seemed to slow down.
+TC_0097,It seemed to get faster.
+TC_0098,It seemed to have a steady pace.
+TC_0099,It seemed to slow down.
+TC_0100,It seemed to have a steady pace.
+TC_0101,It seemed to be steady.
+TC_0102,It seemed to be steady.
+TC_0103,It seemed to get faster and then slower.
+TC_0104,It seemed to have a steady pace.
+TC_0105,It seemed to have a steady pace.
+TC_0106,It seemed to be steady.
+TC_0107,It seemed to be steady.
+TC_0108,It seemed to get faster and then slower.
+TC_0109,It seemed to get faster.
+TC_0110,It did not change; the machine was running at a constant speed.
+TC_0111,It seemed to get faster.
+TC_0112,It seemed to have a steady pace.
+TC_0113,It seemed to be steady.
+TC_0114,It seemed to be steady.
+TC_0115,It seemed to stay steady.
+TC_0116,It seemed to stay steady.
+TC_0117,It seemed to stay steady.
+TC_0118,It seemed to stay steady.
+TC_0119,It remained steady.
+TC_0120,It seemed to stay steady.
+TC_0121,It seemed to stay steady.
+TC_0122,It seemed to stay steady.
+TC_0123,It seemed to stay steady.
+TC_0124,It seemed to stay steady.
+TC_0125,It seemed to stay steady.
+TC_0126,It seemed to stay steady.
+TC_0127,It seemed to stay steady.
+TC_0128,It seemed to have a steady tempo.
+TC_0129,It remained steady.
+TC_0130,It seemed to stay steady.
+TC_0131,It seemed to stay steady.
+TC_0132,It seemed to have a steady speed.
+TC_0133,It remained steady.
+TC_0134,It seemed to stay steady.
+TC_0135,It seemed to stay steady.
+TC_0136,It seemed to slow down and then speed up again.
+TC_0137,"It seemed to have a repetitive pattern, which might imply a steady speed but without variations."
+TC_0138,It seemed to slow down and then speed up again.
+TC_0139,It seemed to slow down before speeding up again.
+TC_0140,It seemed to have a steady pace but with variations.
+TC_0141,It seemed to slow down before getting faster again.
+TC_0142,It seemed to have a steady pace.
+TC_0143,It seemed to have a steady speed.
+TC_0144,It seemed to be steady.
+TC_0145,It seemed to get faster and then slower before returning to steady.
+TC_0146,It seemed to have a steady pace.
+TC_0147,It seemed to get faster and then slower.
+TC_0148,It seemed to get faster and then slower before returning to steady.
+TC_0149,It seemed to have a steady pace.
+TC_0150,It seemed to have a steady pace.
+TC_0151,It seemed to be steady.
+TC_0152,It seemed to get faster and then slower.
+TC_0153,It seemed to have a steady pace.
+TC_0154,It seemed to have a steady speed.
+TC_0155,It seemed to be steady.
+TC_0156,It seemed to get faster.
+TC_0157,It seemed to have a steady pace.
+TC_0158,"It seemed to have a regular pace but with variations, almost like a metronome."
+TC_0159,It seemed to be steady.
+TC_0160,It seemed to be steady.
+TC_0161,It seemed to be steady.
+TC_0162,It seemed to be steady.
+TC_0163,It seemed to be steady.
+TC_0164,It seemed to be steady.
+TC_0165,It remained steady.
+TC_0166,It remained steady.
+TC_0167,It seemed to stay steady.
+TC_0168,It seemed to stay steady.
+TC_0169,It seemed to stay steady.
+TC_0170,It seemed to stay steady.
+TC_0171,It seemed to stay steady.
+TC_0172,It remained steady.
+TC_0173,It seemed to stay steady.
+TC_0174,It seemed to stay steady.
+TC_0175,It seemed to stay steady.
+TC_0176,It seemed to stay steady.
+TC_0177,It seemed to stay steady.
+TC_0178,It seemed to stay steady.
+TC_0179,"It seemed to have a constant tempo, but there might have been variations in pitch or volume."
+TC_0180,"It seemed to have a constant tempo, but there might have been variations in pitch or volume."
+TC_0181,It seemed to stay steady.
+TC_0182,It seemed to stay steady.
+TC_0183,It seemed to stay steady.
+TC_0184,It seemed to stay steady.
+TC_0185,It seemed to have a regular pace but with occasional fast beats.
+TC_0186,It did not seem to change; it was steady.
+TC_0187,It seemed to have a steady pace.
+TC_0188,"It seemed to have a regular pace, consistent in speed."
+TC_0189,It seemed to get faster.
+TC_0190,It seemed to have a steady tempo.
+TC_0191,It did not seem to change; it was steady.
+TC_0192,"It seemed to have a regular pace, consistent in speed."
+TC_0193,It seemed to have a steady tempo.
+TC_0194,It seemed to get faster.
+TC_0195,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_0196,"It seemed to have a changing pace, starting fast and then slowing down."
+TC_0197,It seemed to have a steady tempo but with variations.
+TC_0198,"It seemed to have a regular pace, consistent in speed."
+TC_0199,"It seemed to have a regular pace, consistent in speed."
+TC_0200,It seemed to get faster.
+TC_0201,It seemed to get faster.
+TC_0202,It did not seem to change; the rhythm was steady.
+TC_0203,It seemed to be steady.
+TC_0204,It did not seem to change; it was steady.
+TC_0205,"It seemed to have a repetitive pattern, which might imply a steady speed but without variations it's hard to say for certain."
+TC_0206,"It did not seem to change, it was steady."
+TC_0207,It seemed to be steady.
+TC_0208,"It did not seem to change, it was a consistent slow tempo."
+TC_0209,"It seemed to be changing, starting fast and then slowing down."
+TC_0210,"It did not seem to change, it was steady."
+TC_0211,"It seemed to have a regular pace, consistent in speed."
+TC_0212,It seemed to have a regular pace without any significant changes in speed.
+TC_0213,It seemed to stay steady.
+TC_0214,It seemed to be faster initially and then slower.
+TC_0215,It seemed to be steady.
+TC_0216,It seemed to be faster initially and then slower.
+TC_0217,It seemed to stay steady.
+TC_0218,It seemed to stay steady.
+TC_0219,It seemed to stay steady.
+TC_0220,It seemed to stay steady.
+TC_0221,It seemed to stay steady.
+TC_0222,It seemed to stay steady.
+TC_0223,"The speed of the rhythm seemed to increase over time, making it feel faster."
+TC_0224,"The speed of the rhythm seemed to increase over time, making it feel faster."
+TC_0225,It seemed to stay steady.
+TC_0226,It seemed to stay steady.
+TC_0227,It seemed to stay steady.
+TC_0228,It seemed to get faster.
+TC_0229,It seemed to get faster.
+TC_0230,It seemed to stay steady.
+TC_0231,It seemed to stay steady.
+TC_0232,It seemed to get slower.
+TC_0233,It seemed to get slower.
+TC_0234,It seemed to stay steady.
+TC_0235,"It seemed to have a repetitive pattern, not changing much in speed."
+TC_0236,It seemed to get faster.
+TC_0237,It seemed to have a steady pace.
+TC_0238,It seemed to be steady.
+TC_0239,It seemed to be steady.
+TC_0240,"It seemed to have a varying speed, starting fast and then slowing down."
+TC_0241,It seemed to be getting faster.
+TC_0242,"It seemed to have a repetitive pattern, which might indicate a steady pace but without variations in speed."
+TC_0243,It seemed to get faster as it went on.
+TC_0244,"It seemed to have a repetitive pattern, not changing in speed significantly."
+TC_0245,It seemed to get faster.
+TC_0246,"It did not seem to change, it was a consistent slow tempo."
+TC_0247,It seemed to get faster and then slower.
+TC_0248,"It did not seem to change, it was steady."
+TC_0249,It seemed to get faster and then slower.
+TC_0250,It seemed to be steady.
+TC_0251,"It did not seem to change, it was a consistent slow pace."
+TC_0252,It seemed to be steady.
+TC_0253,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_0254,It seemed to be steady.
+TC_0255,"It did not seem to change, it was a consistent slow pace."
+TC_0256,It seemed to slow down over time.
+TC_0257,"It seemed to have a repetitive pattern, not changing in speed significantly."
+TC_0258,It seemed to be steady.
+TC_0259,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_0260,It seemed to stay steady.
+TC_0261,It seemed to stay steady.
+TC_0262,It seemed to stay steady.
+TC_0263,It seemed to have a steady tempo.
+TC_0264,It remained steady.
+TC_0265,It seemed to stay steady.
+TC_0266,It seemed to stay steady.
+TC_0267,It seemed to stay steady.
+TC_0268,It seemed to have a steady speed.
+TC_0269,It remained steady.
+TC_0270,It seemed to stay steady.
+TC_0271,It seemed to stay steady.
+TC_0272,It seemed to stay steady.
+TC_0273,It seemed to stay steady.
+TC_0274,It seemed to have a steady tempo.
+TC_0275,It remained steady.
+TC_0276,It seemed to stay steady.
+TC_0277,It seemed to stay steady.
+TC_0278,It seemed to have a steady speed.
+TC_0279,It seemed to have a steady tempo.
+TC_0280,It seemed to stay steady.
+TC_0281,It seemed to stay steady.
+TC_0282,It seemed to stay steady.
+TC_0283,It seemed to stay steady.
+TC_0284,It seemed to stay steady.
+TC_0285,It seemed to stay steady.
+TC_0286,It seemed to stay steady.
+TC_0287,It seemed to stay steady.
+TC_0288,It seemed to stay steady.
+TC_0289,It seemed to have a steady speed.
+TC_0290,It seemed to be steady.
+TC_0291,It seemed to be steady.
+TC_0292,It seemed to slow down.
+TC_0293,"It seemed to have a repetitive pattern which might indicate a steady speed, but without additional context or hearing the audio in full, it's unclear."
+TC_0294,It seemed to have a steady pace but with variations.
+TC_0295,It seemed to be steady.
+TC_0296,It seemed to get faster and then slower.
+TC_0297,It seemed to be steady.
+TC_0298,It seemed to have a steady pace but with variations.
+TC_0299,It seemed to be steady.
+TC_0300,It seemed to slow down over time.
+TC_0301,It seemed to be steady.
+TC_0302,It seemed to slow down over time.
+TC_0303,It seemed to be steady.
+TC_0304,It seemed to slow down over time.
+TC_0305,It seemed to be steady.
+TC_0306,It seemed to slow down over time.
+TC_0307,It seemed to stay steady.
+TC_0308,It seemed to stay steady.
+TC_0309,It seemed to stay steady.
+TC_0310,It seemed to stay steady.
+TC_0311,It seemed to stay steady.
+TC_0312,It seemed to stay steady.
+TC_0313,It seemed to have a steady speed.
+TC_0314,It remained steady.
+TC_0315,It seemed to stay steady.
+TC_0316,It seemed to stay steady.
+TC_0317,It seemed to stay steady.
+TC_0318,It seemed to stay steady.
+TC_0319,It seemed to stay steady.
+TC_0320,It seemed to have a steady tempo.
+TC_0321,It seemed to stay steady.
+TC_0322,It seemed to stay steady.
+TC_0323,It seemed to stay steady.
+TC_0324,It seemed to have a steady speed.
+TC_0325,It seemed to stay steady.
+TC_0326,It seemed to stay steady.
+TC_0327,It seemed to stay steady.
+TC_0328,It seemed to stay steady.
+TC_0329,It seemed to have a steady pace.
+TC_0330,It seemed to slow down.
+TC_0331,"It seemed to have a repetitive pattern, which might imply a steady speed but without variations mentioned, it's hard to confirm a specific change in speed."
+TC_0332,It seemed to slow down.
+TC_0333,It seemed to get faster.
+TC_0334,It seemed to slow down.
+TC_0335,"It seemed to have a repetitive pattern which might indicate a steady speed, but no specific changes in speed were indicated."
+TC_0336,It seemed to be steady.
+TC_0337,It seemed to have a steady speed.
+TC_0338,It seemed to be steady.
+TC_0339,It seemed to get faster.
+TC_0340,It seemed to be steady.
+TC_0341,It seemed to be steady.
+TC_0342,It seemed to have a steady pace.
+TC_0343,It seemed to be steady.
+TC_0344,It seemed to slow down over time.
+TC_0345,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_0346,"It seemed to have a regular pace but with variations, almost like a metronome."
+TC_0347,It seemed to be steady.
+TC_0348,"It seemed to have a repetitive pattern, suggesting it was steady."
+TC_0349,It seemed to slow down over time.
+TC_0350,It seemed to be faster.
+TC_0351,It seemed to be faster.
+TC_0352,"It seemed to have a regular pace but with variations, making it somewhat unpredictable."
+TC_0353,It seemed to be steady.
+TC_0354,It seemed to slow down over time.
+TC_0355,"It seemed to be faster, building up gradually."
+TC_0356,It seemed to slow down over time.
+TC_0357,It seemed to get faster and then slower.
+TC_0358,It seemed to have a steady speed.
+TC_0359,It seemed to be steady.
+TC_0360,It seemed to be steady.
+TC_0361,It seemed to stay steady.
+TC_0362,It seemed to stay steady.
+TC_0363,It remained steady.
+TC_0364,It seemed to stay steady.
+TC_0365,It seemed to stay steady.
+TC_0366,It seemed to stay steady.
+TC_0367,It seemed to stay steady.
+TC_0368,It seemed to be steady.
+TC_0369,It seemed to stay steady.
+TC_0370,It seemed to stay steady.
+TC_0371,It seemed to stay steady.
+TC_0372,It remained steady.
+TC_0373,It seemed to have a constant speed.
+TC_0374,It seemed to stay steady.
+TC_0375,It seemed to stay steady.
+TC_0376,It seemed to stay steady.
+TC_0377,It seemed to stay steady.
+TC_0378,It seemed to stay steady.
+TC_0379,It seemed to stay steady.
+TC_0380,It seemed to stay steady.
+TC_0381,It remained steady.
+TC_0382,It seemed to stay steady.
+TC_0383,It seemed to stay steady.
+TC_0384,It remained steady.
+TC_0385,It seemed to stay steady.
+TC_0386,It seemed to stay steady.
+TC_0387,"It did not seem to change, it was steady."
+TC_0388,"It did not seem to change, it was steady."
+TC_0389,"It did not seem to change, it was steady."
+TC_0390,"It did not seem to change, it was steady."
+TC_0391,It seemed to have a steady pace.
+TC_0392,"It seemed to have a regular pace, consistent in speed."
+TC_0393,It did not seem to change; it was steady.
+TC_0394,It did not seem to change; it was steady.
+TC_0395,It seemed to have a steady tempo but with variations.
+TC_0396,"It seemed to have a repetitive pattern, suggesting it was steady."
+TC_0397,"It did not change, it was steady."
+TC_0398,"It seemed to have a repetitive pattern, which might imply a steady speed but without variations mentioned, it's hard to confirm a definite change in speed."
+TC_0399,It seemed to have a steady pace.
+TC_0400,"It did not seem to change, it was steady."
+TC_0401,It seemed to have a steady pace.
+TC_0402,It seemed to be steady.
+TC_0403,It seemed to stay steady.
+TC_0404,It seemed to be steady.
+TC_0405,It seemed to be steady.
+TC_0406,It seemed to get slower.
+TC_0407,It seemed to get slower.
+TC_0408,It seemed to be steady.
+TC_0409,It seemed to stay steady.
+TC_0410,It seemed to stay steady.
+TC_0411,It seemed to get slower.
+TC_0412,It seemed to get slower.
+TC_0413,It seemed to stay steady.
+TC_0414,It seemed to stay steady.
+TC_0415,It seemed to stay steady.
+TC_0416,It seemed to stay steady.
+TC_0417,It seemed to stay steady.
+TC_0418,It seemed to stay steady.
+TC_0419,It seemed to get slower.
+TC_0420,It seemed to get faster.
+TC_0421,It seemed to stay steady.
+TC_0422,It seemed to stay steady.
+TC_0423,"It seemed to have a repetitive pattern, not changing in speed significantly."
+TC_0424,It seemed to be steady.
+TC_0425,"It seemed to have a varying speed, starting fast and then slowing down."
+TC_0426,It seemed to be steady.
+TC_0427,"It did not seem to change, it was steady."
+TC_0428,It seemed to be steady.
+TC_0429,It seemed to be steady.
+TC_0430,"It did not specify changes in speed but rather had a constant, rhythmic pattern."
+TC_0431,"It did not specify, but the note remained the same."
+TC_0432,It seemed to be steady.
+TC_0433,"It did not seem to change, it was a steady pattern."
+TC_0434,It seemed to be steady.
+TC_0435,"It seemed to have a repetitive pattern, suggesting a steady pace."
+TC_0436,"It did not seem to change, it was a consistent slow tempo."
+TC_0437,"It did not change, it remained steady at a consistent tempo."
+TC_0438,It seemed to be steady.
+TC_0439,"It seemed to have a varying speed, starting fast and then slowing down."
+TC_0440,It seemed to be steady.
+TC_0441,"It did not change, it remained steady at a consistent tempo."
+TC_0442,It seemed to be steady.
+TC_0443,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_0444,It seemed to stay steady.
+TC_0445,It seemed to stay steady.
+TC_0446,It seemed to stay steady.
+TC_0447,It seemed to have a steady tempo.
+TC_0448,It seemed to be steady.
+TC_0449,It seemed to stay steady.
+TC_0450,It seemed to stay steady.
+TC_0451,It seemed to have a steady tempo.
+TC_0452,It seemed to be steady.
+TC_0453,It seemed to stay steady.
+TC_0454,It seemed to stay steady.
+TC_0455,It seemed to stay steady.
+TC_0456,It seemed to have a steady tempo.
+TC_0457,It remained steady.
+TC_0458,It seemed to stay steady.
+TC_0459,It seemed to stay steady.
+TC_0460,It seemed to stay steady.
+TC_0461,It seemed to stay steady.
+TC_0462,It seemed to stay steady.
+TC_0463,It seemed to be steady.
+TC_0464,It seemed to have a steady speed.
+TC_0465,It seemed to have a steady tempo.
+TC_0466,It seemed to be steady.
+TC_0467,It seemed to be steady.
+TC_0468,It seemed to have a steady pace.
+TC_0469,It seemed to have a steady pace.
+TC_0470,It seemed to be steady.
+TC_0471,It seemed to be steady.
+TC_0472,"It seemed to have a repetitive pattern which might indicate a steady speed, but the description also notes variations in volume and pitch, suggesting some changes in intensity."
+TC_0473,It seemed to have a steady pace.
+TC_0474,It seemed to slow down over time.
+TC_0475,It seemed to have a steady pace.
+TC_0476,It seemed to be running at a constant speed.
+TC_0477,It seemed to have a steady pace.
+TC_0478,It seemed to have a steady pace.
+TC_0479,It seemed to have a steady pace.
+TC_0480,It seemed to have a steady pace but with variations.
+TC_0481,It seemed to have a steady pace.
+TC_0482,It seemed to get faster and then slower.
+TC_0483,It seemed to stay steady.
+TC_0484,It seemed to stay steady.
+TC_0485,It seemed to have a steady speed.
+TC_0486,It remained steady.
+TC_0487,It seemed to stay steady.
+TC_0488,It seemed to stay steady.
+TC_0489,It seemed to stay steady.
+TC_0490,It seemed to stay steady.
+TC_0491,It seemed to stay steady.
+TC_0492,It seemed to stay steady.
+TC_0493,It remained steady.
+TC_0494,It seemed to stay steady.
+TC_0495,It seemed to stay steady.
+TC_0496,It seemed to stay steady.
+TC_0497,It seemed to stay steady.
+TC_0498,It seemed to stay steady.
+TC_0499,It seemed to stay steady.
+TC_0500,It seemed to stay steady.
+TC_0501,It seemed to have a steady pace but with variations.
+TC_0502,"It seemed to have a repetitive pattern, which might suggest a steady speed but without variations it's hard to say for certain."
+TC_0503,It seemed to have a steady pace.
+TC_0504,It seemed to slow down and then speed up.
+TC_0505,It seemed to have a steady pace.
+TC_0506,It seemed to get slower.
+TC_0507,It seemed to have a steady pace.
+TC_0508,It seemed to have a steady pace.
+TC_0509,It seemed to have a steady pace.
+TC_0510,It seemed to get faster and then slower before returning to steady.
+TC_0511,It seemed to get faster and then slower.
+TC_0512,It seemed to get faster and then slower before returning to steady.
+TC_0513,It seemed to be steady.
+TC_0514,It seemed to be steady.
+TC_0515,It seemed to be steady.
+TC_0516,It seemed to be steady.
+TC_0517,It seemed to stay steady.
+TC_0518,It remained steady.
+TC_0519,It seemed to be steady.
+TC_0520,It seemed to be steady.
+TC_0521,It remained steady.
+TC_0522,It remained steady.
+TC_0523,It seemed to stay steady.
+TC_0524,It seemed to stay steady.
+TC_0525,It seemed to stay steady.
+TC_0526,It seemed to stay steady.
+TC_0527,It seemed to stay steady.
+TC_0528,It seemed to stay steady.
+TC_0529,It seemed to stay steady.
+TC_0530,It seemed to stay steady.
+TC_0531,It seemed to stay steady.
+TC_0532,It seemed to stay steady.
+TC_0533,It remained steady.
+TC_0534,It seemed to stay steady.
+TC_0535,It seemed to stay steady.
+TC_0536,It seemed to stay steady.
+TC_0537,It seemed to stay steady.
+TC_0538,It did not seem to change; the rhythm was steady.
+TC_0539,It seemed to have a changing pitch but no specific speed change indicated.
+TC_0540,It did not seem to change; it was steady.
+TC_0541,"It seemed to have a regular pace but with variations, making it feel slightly offbeat."
+TC_0542,"It seemed to have a repeating pattern, which might indicate a steady speed but could also be perceived as slow due to the repeated nature."
+TC_0543,It seemed to have a steady tempo but with variations.
+TC_0544,"It seemed to have a repetitive pattern, which might indicate a steady speed but without context, it's unclear."
+TC_0545,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_0546,It did not seem to change; it was steady.
+TC_0547,It did not seem to change; the rhythm was steady.
+TC_0548,"It seemed to have a regular pace, consistent in speed."
+TC_0549,It seemed to have a regular pace without any significant changes in speed.
+TC_0550,It did not seem to change; the rhythm was steady.
+TC_0551,It did not seem to change; it was steady.
+TC_0552,It did not seem to change; it was steady.
+TC_0553,"It did not seem to change, it was steady."
+TC_0554,It seemed to have a regular pace but with occasional fast beats.
+TC_0555,It seemed to have a steady pace.
+TC_0556,"It seemed to have a regular pace, consistent in speed."
+TC_0557,"It seemed to have a regular, steady pace without any significant changes in speed."
+TC_0558,"It did not seem to change, it was steady."
+TC_0559,"It seemed to have a regular, steady pace without any significant changes in speed."
+TC_0560,It seemed to be steady.
+TC_0561,It seemed to be steady.
+TC_0562,It seemed to get slower.
+TC_0563,It seemed to get slower.
+TC_0564,It seemed to stay steady.
+TC_0565,It seemed to be steady.
+TC_0566,It seemed to be steady.
+TC_0567,It seemed to stay steady.
+TC_0568,It seemed to stay steady.
+TC_0569,It seemed to stay steady.
+TC_0570,It seemed to stay steady.
+TC_0571,It seemed to stay steady.
+TC_0572,It seemed to stay steady.
+TC_0573,It seemed to stay steady.
+TC_0574,It seemed to have a steady tempo.
+TC_0575,It seemed to stay steady.
+TC_0576,It seemed to get faster.
+TC_0577,It seemed to get slower.
+TC_0578,It seemed to stay steady.
+TC_0579,It seemed to stay steady.
+TC_0580,It seemed to stay steady.
+TC_0581,It seemed to stay steady.
+TC_0582,It seemed to stay steady.
+TC_0583,It seemed to get slower.
+TC_0584,It seemed to get faster.
+TC_0585,It seemed to have a steady pace.
+TC_0586,It seemed to have a steady pace but with variations.
+TC_0587,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_0588,It seemed to be faster.
+TC_0589,It seemed to be steady.
+TC_0590,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_0591,It seemed to have a steady pace.
+TC_0592,"It seemed to have a repetitive pattern, not changing in speed significantly."
+TC_0593,It seemed to get faster.
+TC_0594,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_0595,It seemed to be steady.
+TC_0596,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_0597,It seemed to get faster.
+TC_0598,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_0599,"It did not seem to change, it was a consistent slow tempo."
+TC_0600,"It did not seem to change, it was steady."
+TC_0601,"It did not seem to change, it was a consistent slow tempo."
+TC_0602,"It did not seem to change, it was steady."
+TC_0603,"It did not seem to change, it was a consistent slow tempo."
+TC_0604,It seemed to be steady.
+TC_0605,"It seemed to have a repetitive pattern, suggesting a steady pace."
+TC_0606,"It did not seem to change, it was steady."
+TC_0607,It seemed to have a steady pace.
+TC_0608,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_0609,It seemed to have a steady pace.
+TC_0610,It seemed to stay steady.
+TC_0611,It seemed to stay steady.
+TC_0612,It seemed to stay steady.
+TC_0613,It seemed to stay steady.
+TC_0614,It seemed to stay steady.
+TC_0615,It seemed to have a steady tempo.
+TC_0616,It seemed to be steady.
+TC_0617,It seemed to stay steady.
+TC_0618,It seemed to stay steady.
+TC_0619,It seemed to have a steady tempo.
+TC_0620,It remained steady.
+TC_0621,It seemed to stay steady.
+TC_0622,It seemed to stay steady.
+TC_0623,It seemed to have a steady tempo.
+TC_0624,It remained steady.
+TC_0625,It seemed to stay steady.
+TC_0626,It seemed to stay steady.
+TC_0627,It seemed to have a steady speed.
+TC_0628,It remained steady.
+TC_0629,It seemed to stay steady.
+TC_0630,It seemed to stay steady.
+TC_0631,It seemed to stay steady.
+TC_0632,It seemed to stay steady.
+TC_0633,It seemed to stay steady.
+TC_0634,It seemed to have a steady speed.
+TC_0635,It seemed to have a steady tempo.
+TC_0636,It seemed to stay steady.
+TC_0637,It seemed to stay steady.
+TC_0638,It seemed to be steady.
+TC_0639,It seemed to stay steady.
+TC_0640,It seemed to stay steady.
+TC_0641,It seemed to be steady.
+TC_0642,It seemed to be steady.
+TC_0643,It seemed to be steady.
+TC_0644,It seemed to be steady.
+TC_0645,It seemed to have a steady tempo.
+TC_0646,It seemed to have a steady tempo.
+TC_0647,It seemed to have a steady tempo.
+TC_0648,It seemed to be steady.
+TC_0649,It seemed to be steady.
+TC_0650,It seemed to have a steady tempo.
+TC_0651,It seemed to get faster and then slower.
+TC_0652,It seemed to be steady.
+TC_0653,It seemed to be steady.
+TC_0654,It seemed to be steady.
+TC_0655,It seemed to be steady.
+TC_0656,It seemed to be steady.
+TC_0657,It seemed to be steady.
+TC_0658,It seemed to be steady.
+TC_0659,It seemed to be steady.
+TC_0660,It seemed to be steady.
+TC_0661,It seemed to be steady.
+TC_0662,It seemed to be steady.
+TC_0663,It seemed to slow down over time.
+TC_0664,It seemed to be steady.
+TC_0665,It seemed to get faster and then slower.
+TC_0666,It seemed to stay steady.
+TC_0667,It seemed to stay steady.
+TC_0668,It seemed to stay steady.
+TC_0669,It seemed to stay steady.
+TC_0670,It seemed to stay steady.
+TC_0671,It seemed to stay steady.
+TC_0672,It seemed to stay steady.
+TC_0673,It seemed to stay steady.
+TC_0674,It seemed to stay steady.
+TC_0675,It seemed to stay steady.
+TC_0676,It seemed to stay steady.
+TC_0677,It seemed to stay steady.
+TC_0678,It seemed to stay steady.
+TC_0679,It seemed to stay steady.
+TC_0680,It seemed to stay steady.
+TC_0681,It seemed to stay steady.
+TC_0682,It remained steady.
+TC_0683,It seemed to stay steady.
+TC_0684,It seemed to stay steady.
+TC_0685,"It seemed to have a repetitive pattern, which might imply a steady speed but without variations mentioned, it's hard to confirm a specific change in speed."
+TC_0686,"It seemed to have a repetitive pattern, which might suggest a steady pace but without variations in speed."
+TC_0687,"It seemed to have a regular pace but with variations, almost like a metronome."
+TC_0688,It seemed to be steady.
+TC_0689,"It seemed to have a repetitive pattern, which might suggest a steady pace but without variations in speed."
+TC_0690,"It seemed to have a repetitive pace, consistent but with variations that made it feel dynamic."
+TC_0691,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_0692,"It seemed to have a repetitive pattern, which might imply a steady speed but without variations it's hard to say for certain."
+TC_0693,It seemed to get faster and then slower.
+TC_0694,It seemed to have a steady pace.
+TC_0695,It seemed to get faster.
+TC_0696,It seemed to have a steady speed.
+TC_0697,It seemed to be steady.
+TC_0698,It seemed to get faster and then slower.
+TC_0699,"It seemed to have a repetitive pattern, suggesting a steady pace."
+TC_0700,It seemed to be steady.
+TC_0701,"It seemed to have a regular pace but with variations, making it feel somewhat changing yet steady."
+TC_0702,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_0703,It seemed to get faster and then slower.
+TC_0704,It seemed to get faster and then slower.
+TC_0705,It seemed to be faster when it picked up.
+TC_0706,"It seemed to have a regular pace but with variations, almost like a metronome."
+TC_0707,It seemed to be steady.
+TC_0708,It seemed to be faster when it picked up.
+TC_0709,It seemed to speed up and then slow down.
+TC_0710,It seemed to stay steady.
+TC_0711,It seemed to stay steady.
+TC_0712,It seemed to stay steady.
+TC_0713,It seemed to stay steady.
+TC_0714,It seemed to stay steady.
+TC_0715,It seemed to stay steady.
+TC_0716,It seemed to stay steady.
+TC_0717,It seemed to have a faster pace.
+TC_0718,It seemed to have a faster pace.
+TC_0719,It seemed to stay steady.
+TC_0720,It seemed to stay steady.
+TC_0721,It seemed to stay steady.
+TC_0722,It seemed to stay steady.
+TC_0723,It seemed to stay steady.
+TC_0724,It remained steady.
+TC_0725,It seemed to get faster.
+TC_0726,"It seemed to have a regular pace but with variations, making it somewhat unpredictable."
+TC_0727,It seemed to get faster.
+TC_0728,It seemed to get faster.
+TC_0729,It did not seem to change; it was steady.
+TC_0730,It did not seem to change; it was steady.
+TC_0731,It seemed to have a regular pace without any significant changes in speed.
+TC_0732,It seemed to have a steady pace.
+TC_0733,It seemed to get faster.
+TC_0734,It seemed to be steady.
+TC_0735,"It seemed to have a repetitive pattern, which might imply a steady speed but without variations mentioned, it's hard to confirm a definitive answer."
+TC_0736,It seemed to have a steady pace.
+TC_0737,It seemed to have a steady pace but with variations.
+TC_0738,"It did not seem to change, it was steady."
+TC_0739,"It seemed to have a regular pace, consistent in speed."
+TC_0740,It seemed to have a steady tempo.
+TC_0741,It did not seem to change; it was steady.
+TC_0742,"It did not seem to change, it was steady."
+TC_0743,"It seemed to have a regular pace, consistent in tempo."
+TC_0744,"It seemed to have a regular pace, consistent in tempo."
+TC_0745,It seemed to be faster initially and then slower.
+TC_0746,It seemed to stay steady.
+TC_0747,It seemed to be steady.
+TC_0748,It seemed to be steady.
+TC_0749,It seemed to get slower.
+TC_0750,It seemed to get faster.
+TC_0751,It seemed to stay steady.
+TC_0752,It seemed to stay steady.
+TC_0753,It seemed to be faster initially and then slower.
+TC_0754,It seemed to stay steady.
+TC_0755,It seemed to stay steady.
+TC_0756,"The speed of the rhythm seemed to increase over time, making it feel faster."
+TC_0757,It seemed to stay steady.
+TC_0758,It seemed to get slower.
+TC_0759,It seemed to get faster.
+TC_0760,The speed of the rhythm seemed to increase gradually.
+TC_0761,It seemed to stay steady.
+TC_0762,It seemed to stay steady.
+TC_0763,It seemed to stay steady.
+TC_0764,It seemed to get faster.
+TC_0765,It seemed to be steady.
+TC_0766,It seemed to have a steady pace but with variations.
+TC_0767,It seemed to get faster.
+TC_0768,It seemed to be steady.
+TC_0769,It seemed to slow down gradually.
+TC_0770,It seemed to be steady.
+TC_0771,It did not specify a change in speed but rather a consistent medium tempo.
+TC_0772,It seemed to be steady.
+TC_0773,It seemed to be faster.
+TC_0774,"It did not seem to change, it was a steady pattern."
+TC_0775,It seemed to be speeding up over time.
+TC_0776,It seemed to stay steady.
+TC_0777,It seemed to stay steady.
+TC_0778,It seemed to stay steady.
+TC_0779,It seemed to stay steady.
+TC_0780,It seemed to stay steady.
+TC_0781,It seemed to stay steady.
+TC_0782,It seemed to stay steady.
+TC_0783,It seemed to stay steady.
+TC_0784,It seemed to stay steady.
+TC_0785,It seemed to stay steady.
+TC_0786,It seemed to be steady.
+TC_0787,It seemed to have a steady tempo.
+TC_0788,It remained steady.
+TC_0789,It seemed to stay steady.
+TC_0790,It seemed to stay steady.
+TC_0791,It seemed to get faster.
+TC_0792,It seemed to have a steady pace but with variations.
+TC_0793,It seemed to slow down.
+TC_0794,It seemed to get faster.
+TC_0795,It seemed to have a steady pace.
+TC_0796,It seemed to be steady.
+TC_0797,It seemed to be steady.
+TC_0798,It seemed to have a steady pace but with variations.
+TC_0799,It seemed to have a steady pace.
+TC_0800,It seemed to be steady.
+TC_0801,It seemed to be steady.
+TC_0802,It seemed to slow down.
+TC_0803,It seemed to get faster and then slower.
+TC_0804,It seemed to have a steady pace.
+TC_0805,It seemed to get faster.
+TC_0806,It seemed to get faster.
+TC_0807,It seemed to have a steady pace.
+TC_0808,It seemed to be steady.
+TC_0809,It seemed to be steady.
+TC_0810,It seemed to slow down over time.
+TC_0811,It seemed to get faster.
+TC_0812,It seemed to stay steady.
+TC_0813,It seemed to stay steady.
+TC_0814,It seemed to stay steady.
+TC_0815,It seemed to stay steady.
+TC_0816,It remained steady.
+TC_0817,It seemed to stay steady.
+TC_0818,It seemed to stay steady.
+TC_0819,It seemed to stay steady.
+TC_0820,It seemed to stay steady.
+TC_0821,It seemed to stay steady.
+TC_0822,It seemed to have a constant pace but with added reverb.
+TC_0823,It seemed to have a steady speed.
+TC_0824,It seemed to stay steady.
+TC_0825,It seemed to stay steady.
+TC_0826,It seemed to stay steady.
+TC_0827,It seemed to slow down before speeding up again.
+TC_0828,It seemed to have a steady pace.
+TC_0829,It seemed to slow down.
+TC_0830,It seemed to get faster.
+TC_0831,It seemed to slow down and then speed up again.
+TC_0832,It seemed to slow down.
+TC_0833,It seemed to get faster and then slower before returning to steady.
+TC_0834,It seemed to have a steady pace.
+TC_0835,It seemed to get faster and then slower.
+TC_0836,It seemed to get faster and then slower before returning to steady.
+TC_0837,It seemed to have a steady pace.
+TC_0838,It seemed to have a steady pace.
+TC_0839,It seemed to be steady.
+TC_0840,It seemed to slow down over time.
+TC_0841,It seemed to get faster.
+TC_0842,It seemed to be steady.
+TC_0843,It seemed to stay steady.
+TC_0844,It seemed to stay steady.
+TC_0845,It seemed to be steady.
+TC_0846,It seemed to stay steady.
+TC_0847,It remained steady.
+TC_0848,It seemed to stay steady.
+TC_0849,It seemed to stay steady.
+TC_0850,It seemed to stay steady.
+TC_0851,It seemed to stay steady.
+TC_0852,It seemed to stay steady.
+TC_0853,It seemed to have a constant speed.
+TC_0854,It seemed to stay steady.
+TC_0855,It seemed to stay steady.
+TC_0856,It seemed to stay steady.
+TC_0857,It seemed to have a steady tempo.
+TC_0858,It seemed to stay steady.
+TC_0859,It seemed to stay steady.
+TC_0860,It seemed to stay steady.
+TC_0861,It seemed to have a steady tempo.
+TC_0862,It seemed to stay steady.
+TC_0863,It seemed to stay steady.
+TC_0864,It seemed to stay steady.
+TC_0865,It seemed to stay steady.
+TC_0866,It seemed to stay steady.
+TC_0867,It seemed to stay steady.
+TC_0868,It seemed to be steady.
+TC_0869,"It seemed to have a constant tempo, but there might be variations in pitch or volume."
+TC_0870,It did not seem to change; the rhythm was steady.
+TC_0871,It seemed to get faster.
+TC_0872,It seemed to have a steady pace but with variations.
+TC_0873,It seemed to get faster.
+TC_0874,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_0875,It seemed to get faster.
+TC_0876,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_0877,It seemed to have a steady tempo.
+TC_0878,It seemed to have a steady tempo.
+TC_0879,It seemed to get faster.
+TC_0880,"It seemed to have a changing speed, starting fast and then slowing down."
+TC_0881,"It seemed to have a regular pace, consistent in speed."
+TC_0882,"It seemed to have a regular pace, consistent in speed."
+TC_0883,It seemed to get faster.
+TC_0884,It did not seem to change; it was steady.
+TC_0885,It seemed to be faster initially and then slower.
+TC_0886,It did not seem to change; it was steady.
+TC_0887,It did not seem to change; it was steady.
+TC_0888,"It seemed to have a regular pace, consistent in tempo."
+TC_0889,It seemed to have a steady tempo.
+TC_0890,It seemed to be steady.
+TC_0891,"It did not seem to change, it was steady."
+TC_0892,It seemed to be steady.
+TC_0893,"It did not seem to change, it was steady."
+TC_0894,"It did not seem to change, it was steady."
+TC_0895,It seemed to have a steady tempo.
+TC_0896,"It seemed to have a regular pace, consistent in speed."
+TC_0897,It seemed to slow down over time.
+TC_0898,It seemed to be steady.
+TC_0899,It seemed to be faster initially and then slower.
+TC_0900,It seemed to be faster initially and then slower.
+TC_0901,It seemed to get faster.
+TC_0902,It seemed to stay steady.
+TC_0903,It seemed to stay steady.
+TC_0904,It seemed to get slower.
+TC_0905,It seemed to get slower.
+TC_0906,It seemed to stay steady.
+TC_0907,It seemed to stay steady.
+TC_0908,It seemed to get faster.
+TC_0909,It seemed to stay steady.
+TC_0910,It seemed to stay steady.
+TC_0911,"The speed of the rhythm seemed to increase over time, making it feel faster."
+TC_0912,The speed of the rhythm seemed to increase gradually.
+TC_0913,It seemed to stay steady.
+TC_0914,It seemed to stay steady.
+TC_0915,It seemed to stay steady.
+TC_0916,It seemed to stay steady.
+TC_0917,It seemed to stay steady.
+TC_0918,It seemed to get faster.
+TC_0919,It seemed to get faster.
+TC_0920,"It seemed to have a repetitive pattern, not changing much in speed."
+TC_0921,It seemed to get faster and then slower.
+TC_0922,It seemed to have a steady pace but with variations.
+TC_0923,It seemed to slow down before speeding up again.
+TC_0924,It seemed to get faster and then slower.
+TC_0925,It seemed to slow down.
+TC_0926,"It seemed to have a repetitive pattern, which might indicate a steady pace but without variations in speed."
+TC_0927,It seemed to be steady.
+TC_0928,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_0929,It seemed to get faster.
+TC_0930,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_0931,It seemed to be steady.
+TC_0932,It seemed to be steady.
+TC_0933,It seemed to slow down.
+TC_0934,"It did not seem to change, it was a consistent slow tempo."
+TC_0935,It seemed to be faster.
+TC_0936,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_0937,It seemed to slow down over time.
+TC_0938,"It did not seem to change, it was a consistent slow tempo."
+TC_0939,It seemed to be steady.
+TC_0940,"It seemed to have a repetitive pattern, which might imply a steady speed but without variations mentioned, it's hard to confirm a precise speed change."
+TC_0941,"It did not seem to change, the rhythm remained steady."
+TC_0942,"It did not seem to change, it was a consistent slow pace."
+TC_0943,It seemed to be steady.
+TC_0944,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_0945,It seemed to be faster.
+TC_0946,"It did not seem to change, it was a consistent slow tempo."
+TC_0947,It seemed to slow down over time.
+TC_0948,It seemed to stay steady.
+TC_0949,It seemed to stay steady.
+TC_0950,It seemed to stay steady.
+TC_0951,It seemed to stay steady.
+TC_0952,It seemed to have a steady tempo.
+TC_0953,It remained steady.
+TC_0954,It seemed to stay steady.
+TC_0955,It seemed to stay steady.
+TC_0956,It seemed to stay steady.
+TC_0957,It seemed to stay steady.
+TC_0958,It seemed to stay steady.
+TC_0959,It seemed to stay steady.
+TC_0960,It seemed to stay steady.
+TC_0961,It seemed to have a steady tempo.
+TC_0962,It remained steady.
+TC_0963,It seemed to stay steady.
+TC_0964,It seemed to stay steady.
+TC_0965,It seemed to stay steady.
+TC_0966,It seemed to have a steady tempo.
+TC_0967,It seemed to have a steady tempo.
+TC_0968,It seemed to stay steady.
+TC_0969,It seemed to be steady.
+TC_0970,It seemed to stay steady.
+TC_0971,It seemed to stay steady.
+TC_0972,It seemed to stay steady.
+TC_0973,It seemed to stay steady.
+TC_0974,It seemed to have a steady speed.
+TC_0975,It seemed to have a steady tempo.
+TC_0976,It seemed to be steady.
+TC_0977,It seemed to slow down.
+TC_0978,It seemed to have a regular pace but with occasional fast beats.
+TC_0979,It seemed to slow down.
+TC_0980,"It seemed to have a repetitive pattern which might indicate a steady speed, but without additional context or hearing the actual rhythm, it's unclear."
+TC_0981,It seemed to slow down.
+TC_0982,It seemed to have a steady pace but with variations.
+TC_0983,It seemed to have a steady pace but with variations.
+TC_0984,It seemed to be steady.
+TC_0985,It seemed to slow down over time.
+TC_0986,It seemed to be steady.
+TC_0987,It seemed to be steady.
+TC_0988,It seemed to be steady.
+TC_0989,It seemed to be steady.
+TC_0990,It seemed to slow down over time.
+TC_0991,It seemed to be steady.
+TC_0992,It seemed to get faster and then slower.
+TC_0993,It seemed to be steady.
+TC_0994,It seemed to slow down over time.
+TC_0995,It seemed to stay steady.
+TC_0996,It seemed to stay steady.
+TC_0997,It seemed to stay steady.
+TC_0998,It seemed to stay steady.
+TC_0999,It seemed to stay steady.
+TC_1000,It remained steady.
+TC_1001,It seemed to stay steady.
+TC_1002,It seemed to stay steady.
+TC_1003,It seemed to stay steady.
+TC_1004,It seemed to have a steady tempo.
+TC_1005,It seemed to stay steady.
+TC_1006,It seemed to stay steady.
+TC_1007,It seemed to stay steady.
+TC_1008,It seemed to stay steady.
+TC_1009,It seemed to stay steady.
+TC_1010,It seemed to stay steady.
+TC_1011,"It seemed to have a constant tempo, but there might be variations in pitch or volume contributing to the perception of changing speed."
+TC_1012,It seemed to stay steady.
+TC_1013,It seemed to have a steady tempo.
+TC_1014,It remained steady.
+TC_1015,It seemed to have a constant speed.
+TC_1016,It seemed to stay steady.
+TC_1017,It seemed to stay steady.
+TC_1018,It seemed to stay steady.
+TC_1019,It seemed to stay steady.
+TC_1020,It seemed to stay steady.
+TC_1021,It seemed to have a steady speed.
+TC_1022,It seemed to stay steady.
+TC_1023,It seemed to stay steady.
+TC_1024,It seemed to have a steady speed.
+TC_1025,It seemed to have a steady speed.
+TC_1026,"It seemed to have a repetitive pattern, which might suggest a steady pace but lacks variations to confirm a definitive answer."
+TC_1027,"It seemed to have a repetitive pattern, which might imply a steady speed but without variations it's hard to say for certain."
+TC_1028,"It seemed to have a regular pace but with variations, almost like a metronome."
+TC_1029,It seemed to be steady.
+TC_1030,It seemed to slow down before speeding up again.
+TC_1031,It seemed to have a steady pace.
+TC_1032,"It seemed to have a repetitive pattern, which might imply a steady speed but without variations it's hard to say for certain."
+TC_1033,It seemed to have a steady speed.
+TC_1034,It seemed to be steady.
+TC_1035,It seemed to get faster.
+TC_1036,It seemed to be steady.
+TC_1037,It seemed to get faster.
+TC_1038,It seemed to get faster.
+TC_1039,It seemed to get faster.
+TC_1040,It seemed to have a steady pace but with variations.
+TC_1041,It seemed to have a steady speed.
+TC_1042,It seemed to be steady.
+TC_1043,It seemed to be steady.
+TC_1044,It seemed to get faster and then slower.
+TC_1045,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_1046,It seemed to have a steady pace.
+TC_1047,It seemed to be steady.
+TC_1048,It seemed to be steady.
+TC_1049,It seemed to slow down over time.
+TC_1050,It seemed to be steady.
+TC_1051,It seemed to get faster and then slower.
+TC_1052,"It seemed to have a repetitive pace but with variations, making it more dynamic than constant."
+TC_1053,It seemed to slow down over time.
+TC_1054,It seemed to be steady.
+TC_1055,"It seemed to have a regular pace but with variations, making it somewhat unpredictable."
+TC_1056,It seemed to be steady.
+TC_1057,It seemed to be steady.
+TC_1058,It seemed to stay steady.
+TC_1059,It seemed to be steady.
+TC_1060,It seemed to stay steady.
+TC_1061,It seemed to stay steady.
+TC_1062,It seemed to stay steady.
+TC_1063,It seemed to stay steady.
+TC_1064,It remained steady.
+TC_1065,It seemed to stay steady.
+TC_1066,It seemed to stay steady.
+TC_1067,"It seemed to have a constant tempo, but there might be variations in pitch or texture that could make it seem slightly changing."
+TC_1068,It seemed to stay steady.
+TC_1069,It seemed to stay steady.
+TC_1070,It seemed to stay steady.
+TC_1071,It seemed to stay steady.
+TC_1072,It seemed to have a changing pitch but no specific speed change indicated.
+TC_1073,"It did not seem to change, it was steady."
+TC_1074,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_1075,"It did not seem to change, it was steady."
+TC_1076,"It seemed to have a regular pace, consistent in speed."
+TC_1077,"It seemed to have a regular pace, consistent in speed."
+TC_1078,It seemed to have a steady tempo but with variations.
+TC_1079,It did not seem to change; it was steady.
+TC_1080,"It seemed to have a changing pace, starting faster and then slowing down."
+TC_1081,"It seemed to have a repetitive pattern which might indicate a steady speed, but no specific changes in speed were indicated."
+TC_1082,"It did not seem to change, it was steady."
+TC_1083,"It seemed to have a repetitive pattern which might indicate a steady speed, but there's no explicit mention of tempo variation."
+TC_1084,It did not seem to change; it was steady.
+TC_1085,It seemed to have a steady tempo.
+TC_1086,"It seemed to have a regular pace, consistent in speed."
+TC_1087,It seemed to have a steady pace but with variations.
+TC_1088,"It did not seem to change, it was steady."
+TC_1089,It seemed to have a steady pace but with variations.
+TC_1090,It seemed to be steady.
+TC_1091,It seemed to be steady.
+TC_1092,It seemed to get faster.
+TC_1093,It seemed to get slower.
+TC_1094,It seemed to be steady.
+TC_1095,It seemed to be steady.
+TC_1096,It seemed to be steady.
+TC_1097,It seemed to get slower.
+TC_1098,It seemed to get slower.
+TC_1099,It seemed to be faster initially and then slower.
+TC_1100,It seemed to stay steady.
+TC_1101,It seemed to get slower.
+TC_1102,It seemed to get slower.
+TC_1103,"It seemed to have a regular, steady tempo."
+TC_1104,It seemed to be faster initially and then slower.
+TC_1105,It seemed to get faster.
+TC_1106,It seemed to get slower.
+TC_1107,It seemed to get faster.
+TC_1108,It seemed to stay steady.
+TC_1109,It seemed to stay steady.
+TC_1110,It seemed to stay steady.
+TC_1111,It seemed to stay steady.
+TC_1112,It seemed to get faster.
+TC_1113,It seemed to get faster.
+TC_1114,It seemed to stay steady.
+TC_1115,It seemed to stay steady.
+TC_1116,It seemed to stay steady.
+TC_1117,It seemed to be steady.
+TC_1118,"It did not specify, but the note remained the same."
+TC_1119,It seemed to be steady.
+TC_1120,It seemed to get faster.
+TC_1121,It seemed to be steady.
+TC_1122,It seemed to get faster.
+TC_1123,It seemed to be steady.
+TC_1124,It did not specify changes in speed but rather had a constant rhythm.
+TC_1125,It seemed to be steady.
+TC_1126,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_1127,It seemed to be steady.
+TC_1128,It seemed to be steady.
+TC_1129,It seemed to be steady.
+TC_1130,"It did not seem to change, it was a consistent slow tempo."
+TC_1131,"It did not seem to change, it was a steady pattern."
+TC_1132,It seemed to be steady.
+TC_1133,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_1134,It seemed to be steady.
+TC_1135,It seemed to be steady.
+TC_1136,It seemed to stay steady.
+TC_1137,It seemed to stay steady.
+TC_1138,It seemed to have a steady tempo.
+TC_1139,It seemed to have a steady tempo.
+TC_1140,It seemed to be steady.
+TC_1141,It seemed to stay steady.
+TC_1142,It seemed to stay steady.
+TC_1143,It seemed to stay steady.
+TC_1144,It seemed to stay steady.
+TC_1145,It seemed to have a steady tempo.
+TC_1146,It seemed to stay steady.
+TC_1147,It seemed to stay steady.
+TC_1148,It seemed to stay steady.
+TC_1149,It seemed to stay steady.
+TC_1150,It seemed to have a steady pace but with variations.
+TC_1151,It seemed to have a steady pace.
+TC_1152,"It seemed to have a repetitive pattern which might indicate a steady speed, but the description also notes variations in volume and pitch, suggesting some changes in intensity."
+TC_1153,It seemed to be steady.
+TC_1154,It seemed to be steady.
+TC_1155,It seemed to be running at a constant speed.
+TC_1156,It seemed to slow down over time.
+TC_1157,It seemed to have a steady pace.
+TC_1158,It seemed to be steady.
+TC_1159,It seemed to be steady.
+TC_1160,It seemed to have a steady pace.
+TC_1161,It seemed to slow down over time.
+TC_1162,It seemed to have a steady pace.
+TC_1163,It seemed to have a steady pace.
+TC_1164,It seemed to have a steady pace.
+TC_1165,It seemed to have a steady pace but with variations.
+TC_1166,It seemed to have a steady pace.
+TC_1167,It seemed to be steady.
+TC_1168,It seemed to be steady.
+TC_1169,It seemed to have a steady pace.
+TC_1170,It seemed to get faster.
+TC_1171,It seemed to have a steady pace.
+TC_1172,It seemed to be steady.
+TC_1173,It seemed to be steady.
+TC_1174,It seemed to stay steady.
+TC_1175,It seemed to stay steady.
+TC_1176,It seemed to stay steady.
+TC_1177,It seemed to stay steady.
+TC_1178,It seemed to have a steady tempo.
+TC_1179,It seemed to have a steady speed.
+TC_1180,It seemed to stay steady.
+TC_1181,It seemed to stay steady.
+TC_1182,It seemed to stay steady.
+TC_1183,It remained steady.
+TC_1184,It seemed to stay steady.
+TC_1185,It seemed to stay steady.
+TC_1186,It seemed to stay steady.
+TC_1187,It seemed to stay steady.
+TC_1188,It seemed to stay steady.
+TC_1189,It seemed to stay steady.
+TC_1190,It seemed to stay steady.
+TC_1191,It seemed to stay steady.
+TC_1192,It seemed to stay steady.
+TC_1193,It seemed to stay steady.
+TC_1194,It seemed to stay steady.
+TC_1195,It seemed to have a steady pace.
+TC_1196,"It seemed to have a repetitive pattern, which might indicate a steady speed but without variations."
+TC_1197,It seemed to have a steady pace but with variations.
+TC_1198,"It seemed to have a repetitive pattern, suggesting a steady speed."
+TC_1199,"It seemed to have a regular pace but with variations, almost like a metronome."
+TC_1200,It seemed to be steady.
+TC_1201,It seemed to slow down and then speed up again.
+TC_1202,It seemed to have a steady pace.
+TC_1203,It seemed to have a steady pace.
+TC_1204,It seemed to be steady.
+TC_1205,It seemed to be steady.
+TC_1206,It seemed to slow down and then speed up again.
+TC_1207,It seemed to have a steady pace.
+TC_1208,"It seemed to have a repetitive pattern, which might suggest a steady speed but without variations."
+TC_1209,It seemed to have a steady pace.
+TC_1210,It seemed to be steady.
+TC_1211,"It seemed to have a repetitive pattern, which might suggest a steady speed but without variations."
+TC_1212,It seemed to speed up and then slow down.
+TC_1213,It seemed to get faster and then slower before returning to steady.
+TC_1214,It seemed to have a steady pace.
+TC_1215,It seemed to get faster and then slower before returning to steady.
+TC_1216,It seemed to be steady.
+TC_1217,It seemed to be steady.
+TC_1218,It seemed to be steady.
+TC_1219,It seemed to be steady.
+TC_1220,It seemed to stay steady.
+TC_1221,It seemed to stay steady.
+TC_1222,It seemed to stay steady.
+TC_1223,It seemed to stay steady.
+TC_1224,It seemed to stay steady.
+TC_1225,It seemed to stay steady.
+TC_1226,It seemed to stay steady.
+TC_1227,It remained steady.
+TC_1228,It remained steady.
+TC_1229,"It seemed to have a repetitive pattern, indicating it was steady."
+TC_1230,It seemed to have a steady tempo.
+TC_1231,It seemed to stay steady.
+TC_1232,It seemed to stay steady.
+TC_1233,It seemed to stay steady.
+TC_1234,It remained steady.
+TC_1235,It remained steady.
+TC_1236,It seemed to stay steady.
+TC_1237,It seemed to stay steady.
+TC_1238,"It seemed to have a regular pace but with occasional fast beats, making it somewhat unpredictable in terms of speed changes."
+TC_1239,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_1240,It did not seem to change; the rhythm was steady.
+TC_1241,It did not seem to change; it was steady.
+TC_1242,"It seemed to have a regular pace, consistent in speed."
+TC_1243,It seemed to have a steady tempo.
+TC_1244,"It seemed to have a changing pace, starting fast and then slowing down."
+TC_1245,"It seemed to have a repetitive pattern, which might indicate a steady pace but without variations in speed."
+TC_1246,It seemed to get faster.
+TC_1247,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_1248,It seemed to get faster.
+TC_1249,"It seemed to have a changing speed, starting fast and then slowing down."
+TC_1250,"It seemed to have a regular pace, consistent in speed."
+TC_1251,It seemed to have a steady tempo.
+TC_1252,"It did not change, it was steady."
+TC_1253,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_1254,It did not seem to change; the rhythm was steady.
+TC_1255,"It seemed to have a repetitive pattern, which might indicate a steady pace but lacks variation to confirm a definitive answer."
+TC_1256,"It did not seem to change, it was a consistent slow tempo."
+TC_1257,It seemed to have a steady pace but with variations.
+TC_1258,"It seemed to have a regular pace, but with occasional fast beats, making it somewhat unpredictable."
+TC_1259,It seemed to have a steady pace but with variations.
+TC_1260,It seemed to be steady.
+TC_1261,It seemed to be steady.
+TC_1262,It seemed to be steady.
+TC_1263,It seemed to be steady.
+TC_1264,It seemed to stay steady.
+TC_1265,It seemed to get faster.
+TC_1266,It seemed to get faster.
+TC_1267,It seemed to get slower.
+TC_1268,It seemed to be faster initially and then slower.
+TC_1269,It seemed to stay steady.
+TC_1270,It seemed to be faster initially and then slower.
+TC_1271,It seemed to stay steady.
+TC_1272,It seemed to stay steady.
+TC_1273,"It seemed to have a constant tempo, but there might be variations in pitch or texture that could make it sound faster or slower."
+TC_1274,It seemed to stay steady.
+TC_1275,It seemed to stay steady.
+TC_1276,It seemed to get slower.
+TC_1277,It seemed to get faster.
+TC_1278,It seemed to stay steady.
+TC_1279,It seemed to stay steady.
+TC_1280,It seemed to get slower.
+TC_1281,It seemed to get slower.
+TC_1282,It seemed to stay steady.
+TC_1283,It seemed to stay steady.
+TC_1284,It seemed to stay steady.
+TC_1285,It seemed to be steady.
+TC_1286,"It seemed to have a varying speed, starting fast and then slowing down."
+TC_1287,It seemed to be getting faster.
+TC_1288,It seemed to be steady.
+TC_1289,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_1290,It seemed to get faster.
+TC_1291,"It seemed to have a repetitive pattern, which might indicate a steady pace but without variations in speed."
+TC_1292,It seemed to have a slightly faster pace.
+TC_1293,"It did not seem to change, it was steady."
+TC_1294,"It did not seem to change, it was steady."
+TC_1295,"It did not seem to change, it was a consistent slow tempo."
+TC_1296,It seemed to be steady.
+TC_1297,It seemed to be steady.
+TC_1298,"It did not seem to change, it was a consistent slow tempo."
+TC_1299,"It did not seem to change, it was a consistent slow tempo."
+TC_1300,It seemed to be steady.
+TC_1301,"It seemed to have a varying speed, starting fast and then slowing down."
+TC_1302,"It seemed to have a repetitive pattern, not changing much in speed."
+TC_1303,"It did not seem to change, it was a consistent slow tempo."
+TC_1304,It seemed to be steady.
+TC_1305,"It seemed to have a varying speed, starting fast and then slowing down."
+TC_1306,"It did not seem to change, the rhythm remained steady."
+TC_1307,It seemed to be steady.
+TC_1308,It seemed to be steady.
+TC_1309,"It seemed to have a repetitive pattern, which might imply a steady speed but without variations indicated by the description."
+TC_1310,"It seemed to have a repetitive pattern, which might indicate a steady pace but lacks variation to confirm a definitive answer."
+TC_1311,It seemed to be steady.
+TC_1312,"It did not seem to change, it was a consistent slow pace."
+TC_1313,It seemed to be steady.
+TC_1314,"It seemed to have a varying speed, sometimes faster and then slower."
+TC_1315,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_1316,It seemed to stay steady.
+TC_1317,It seemed to be steady.
+TC_1318,It seemed to stay steady.
+TC_1319,It seemed to be steady.
+TC_1320,It seemed to stay steady.
+TC_1321,It seemed to have a steady tempo.
+TC_1322,It seemed to be steady.
+TC_1323,It seemed to stay steady.
+TC_1324,It seemed to stay steady.
+TC_1325,It seemed to stay steady.
+TC_1326,It seemed to stay steady.
+TC_1327,It seemed to stay steady.
+TC_1328,It seemed to stay steady.
+TC_1329,It seemed to have a steady tempo.
+TC_1330,It seemed to have a steady tempo.
+TC_1331,It seemed to be steady.
+TC_1332,It seemed to stay steady.
+TC_1333,It seemed to stay steady.
+TC_1334,It seemed to have a steady speed.
+TC_1335,It seemed to have a steady tempo.
+TC_1336,It seemed to stay steady.
+TC_1337,It seemed to stay steady.
+TC_1338,It seemed to be steady.
+TC_1339,It seemed to be steady.
+TC_1340,It seemed to be steady.
+TC_1341,It seemed to be steady.
+TC_1342,It seemed to have a steady tempo.
+TC_1343,It seemed to be steady.
+TC_1344,It seemed to be steady.
+TC_1345,It seemed to be steady.
+TC_1346,It seemed to slow down.
+TC_1347,It seemed to have a steady tempo.
+TC_1348,It seemed to be steady.
+TC_1349,It seemed to be steady.
+TC_1350,"It seemed to have a regular pace but with variations, making it feel slightly faster or slower at times."
+TC_1351,"It seemed to have a regular pace but with variations, making it more dynamic than steady."
+TC_1352,It seemed to be steady.
+TC_1353,It seemed to be steady.
+TC_1354,It seemed to slow down.
+TC_1355,It seemed to be steady.
+TC_1356,It seemed to be steady.
+TC_1357,It seemed to be steady.
+TC_1358,It seemed to be steady.
+TC_1359,It seemed to be steady.
+TC_1360,It seemed to be steady.
+TC_1361,It seemed to be steady.
+TC_1362,It seemed to be steady.
+TC_1363,It seemed to get faster.
+TC_1364,It seemed to be steady.
+TC_1365,It seemed to be steady.
+TC_1366,It seemed to be steady.
+TC_1367,It seemed to be steady.
+TC_1368,It seemed to slow down over time.
+TC_1369,It seemed to stay steady.
+TC_1370,It seemed to be steady.
+TC_1371,It seemed to stay steady.
+TC_1372,It seemed to be steady.
+TC_1373,It seemed to stay steady.
+TC_1374,It seemed to stay steady.
+TC_1375,It remained steady.
+TC_1376,It seemed to stay steady.
+TC_1377,It seemed to stay steady.
+TC_1378,It seemed to stay steady.
+TC_1379,It seemed to stay steady.
+TC_1380,It seemed to stay steady.
+TC_1381,It seemed to have a steady tempo.
+TC_1382,It remained steady.
+TC_1383,It seemed to stay steady.
+TC_1384,It seemed to stay steady.
+TC_1385,It seemed to stay steady.
+TC_1386,It seemed to have a steady tempo.
+TC_1387,It seemed to stay steady.
+TC_1388,It seemed to stay steady.
+TC_1389,It remained steady.
+TC_1390,It seemed to stay steady.
+TC_1391,It seemed to stay steady.
+TC_1392,It seemed to stay steady.
+TC_1393,It seemed to stay steady.
+TC_1394,It seemed to stay steady.
+TC_1395,It seemed to have a steady speed.
+TC_1396,It seemed to have a steady speed.
+TC_1397,"It seemed to have a repetitive beat, suggesting a steady pace."
+TC_1398,"It seemed to have a repetitive pace, similar to a metronome, indicating a steady speed."
+TC_1399,It seemed to have a steady speed.
+TC_1400,It seemed to be steady.
+TC_1401,"It seemed to have a regular pace but with variations, making it somewhat unpredictable."
+TC_1402,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_1403,It seemed to slow down at some point.
+TC_1404,It seemed to have a steady pace.
+TC_1405,"It seemed to have a regular pace but with variations, almost like a metronome."
+TC_1406,It seemed to be steady.
+TC_1407,It seemed to be steady.
+TC_1408,It seemed to slow down.
+TC_1409,It seemed to get faster and then slower.
+TC_1410,It seemed to get faster and then slower.
+TC_1411,It seemed to be steady.
+TC_1412,It seemed to be steady.
+TC_1413,It seemed to slow down.
+TC_1414,It seemed to be steady.
+TC_1415,"It seemed to have a regular pace but with variations, making it feel somewhat unpredictable."
+TC_1416,It seemed to have a steady pace.
+TC_1417,It seemed to be steady.
+TC_1418,It seemed to be steady.
+TC_1419,It seemed to be steady.
+TC_1420,"It seemed to have a repetitive pattern, which might imply a steady pace but without variations in speed."
+TC_1421,It seemed to have a steady pace.
+TC_1422,It seemed to be steady.
+TC_1423,"It seemed to have a regular pace but with variations, making it feel somewhat irregular."
+TC_1424,"It seemed to have a repetitive pace, similar to a marching beat, but with variations that might make it feel slightly faster or slower over time."
+TC_1425,It seemed to be steady.
+TC_1426,"It seemed to have a regular pace but with variations, almost like a metronome."
+TC_1427,It seemed to be steady.
+TC_1428,It seemed to get faster and then slower before returning to steady.
+TC_1429,"It seemed to be faster, then slower, and then back to faster."
+TC_1430,It seemed to be steady.
+TC_1431,"It seemed to have a regular pace but with variations, resembling a marching beat."
+TC_1432,It seemed to be steady.
+TC_1433,It seemed to get faster and then slower before returning to steady.

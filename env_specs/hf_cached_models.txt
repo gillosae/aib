@@ -1,0 +1,9 @@
+Qwen/Qwen-Audio-Chat
+Qwen/Qwen2-Audio-7B-Instruct
+m-a-p/MERT-v1-330M
+mistralai/Voxtral-Mini-3B-2507
+moonshotai/Kimi-Audio-7B-Instruct
+nvidia/audio-flamingo-3-hf
+zai-org/glm-4-voice-9b
+zai-org/glm-4-voice-decoder
+zai-org/glm-4-voice-tokenizer

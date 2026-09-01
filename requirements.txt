@@ -1,0 +1,30 @@
+# Stimulus generation. Versions are lower bounds verified on Python 3.12.
+numpy>=1.26
+scipy>=1.11
+librosa>=0.10
+soundfile>=0.12
+pyworld>=0.3          # WORLD vocoder: speech->song musicalisation
+numba>=0.59           # optional; generators fall back to pure numpy without it
+tqdm>=4.66
+pandas>=2.0
+requests>=2.31
+
+# Network text-to-speech for the two speech illusions.
+edge-tts>=6.1
+gTTS>=2.5
+
+# Optional: forced alignment for speech->song phrase extraction. Without it the
+# extractor falls back to proportional word-position estimates, which cut in
+# neighbouring words. This pulls in torch.
+stable-ts>=2.19
+
+# Optional: torch is imported only to detect a GPU for the speech->song
+# alignment step, and generation falls back to CPU when it is absent. Installing
+# stable-ts already provides it.
+# torch>=2.0
+
+# Optional: the Gemini batch driver in tools/gemini_batch.py
+google-genai>=1.0
+
+# Model inference environments are NOT covered here: the models pin conflicting
+# transformers majors and must live in separate venvs. See env_specs/.

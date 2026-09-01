@@ -1,0 +1,22 @@
+# Generated stimulus audio and its sidecars. All of it is rebuilt from meta/*.csv
+# by scripts/generate_data.sh, so it is build output rather than source.
+*.wav
+*.flac
+data/*/*/
+data/.tts_cache/
+data/.gtts_cache/
+data/.flac_cache/
+data/.gemini_batch/
+
+# Model weights and environments
+models/
+venvs/
+*.pth
+*.bin
+*.safetensors
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/

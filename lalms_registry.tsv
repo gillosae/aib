@@ -1,0 +1,70 @@
+# Registry of LALM inference jobs for scripts/run_models.sh
+#
+# venv_python uses ${AIB_VENVS}, which run_models.sh expands from the
+# AIB_VENVS environment variable. The environments cannot be merged: the
+# models pin conflicting transformers majors (see env_specs/).
+#   export AIB_VENVS=/path/to/your/venvs
+# Columns (TAB separated):
+#   status	model_name	venv_python	script	extra_env
+#
+# status:  READY   = verified end-to-end on this machine (real .wav -> sensible text)
+#          BLOCKED = listed in the README, script not shipped here
+#          SKIPPED = intentionally not attempted
+# extra_env: comma-separated KEY=VALUE pairs, or "-" for none.
+#
+# run_all_lalms.sh executes only rows whose status is READY.
+READY	Qwen2-Audio-7B-Instruct	${AIB_VENVS}/hf_fast/bin/python	inference/qwen2_audio_instruct.py	-
+READY	Qwen2-Audio-7B-Instruct-refined	${AIB_VENVS}/hf_fast/bin/python	inference/qwen2_audio_refined.py	-
+READY	audio-flamingo-3-hf	${AIB_VENVS}/hf_fast/bin/python	inference/audio_flamingo_chat.py	-
+READY	Voxtral-Mini-3B-2507-Transformers	${AIB_VENVS}/hf_fast/bin/python	inference/voxtral_mini_transformers.py	-
+READY	Qwen-Audio-Chat	${AIB_VENVS}/qwen_audio_chat/bin/python	inference/qwen_audio_chat.py	-
+READY	MU-LLaMA	${AIB_VENVS}/mullama/bin/python	inference/mullama.py	-
+READY	GLM-4-Voice	${AIB_VENVS}/glm4_voice/bin/python	inference/glm4_voice.py	-
+
+READY	Pengi	${AIB_VENVS}/pengi/bin/python	inference/pengi.py	-
+READY	Pengi-refined	${AIB_VENVS}/pengi/bin/python	inference/pengi_refined.py	-
+READY	Fun-Audio-Chat	${AIB_VENVS}/funaudiochat/bin/python	inference/fun_audio_chat.py	-
+
+
+# NOTE ON MOSHI: the fixed script now captures the answer as well as Moshi's opening
+# greeting, so new rows read "Hey, how is it going? Yeah, I did..." whereas the older
+# final_results/Moshi/ rows are greeting-ONLY ("Hi, how's it going?") and carry no
+# answer. New rows are strictly better, but the two halves are not comparable --
+# consider re-running Moshi over all ten categories rather than only the five new ones.
+
+# NOTE ON RESULT-DIR NAMES: inference/pengi.py writes final_results/Pengi/ but the
+# valid older rows live in final_results/Pengi_dep/ (same for Qwen-Audio_dep). Pengi's
+# output here reproduces those old rows byte-for-byte on 3 of 4 categories, so the two
+# halves belong together -- rename Pengi_dep -> Pengi before the sweep, or the
+# benchmark ends up split across two directories.
+
+# --- Qwen-Audio ------------------------------------------------------------
+# Qwen-Audio-refined = Qwen-Audio-CHAT + the refined meta/<illusion>_qwen2.csv
+# prompts, exactly mirroring the Qwen2-Audio-7B-Instruct / -refined pair (same
+# checkpoint, refined wording). Verified on GPU 3 over 3 categories.
+# Bugs fixed in inference/qwen_audio_refined.py: (1) it pointed at the PRETRAINED
+# Qwen/Qwen-Audio, (2) it never passed audio_info to the tokenizer and generate(),
+# so the remote code raised "TypeError: 'NoneType' object is not subscriptable" on
+# every row -- the real cause of the 100% ERROR rows in final_results/, (3) its
+# ILLUSION filter referenced an undefined `meta_files` (NameError), and (4) it
+# filtered "_qwen2.csv" out of its candidate list and then looked for it, so the
+# refined prompts were dead code. Set QWEN_AUDIO_REFINED_MODEL_ID=Qwen/Qwen-Audio
+# to go back to the pretrained checkpoint.
+READY	Qwen-Audio-refined	${AIB_VENVS}/qwen_audio_chat/bin/python	inference/qwen_audio_refined.py	-
+
+# Qwen-Audio_dep is the PRETRAINED Qwen/Qwen-Audio. inference/qwen_audio.py is fixed
+# and runs clean (it previously pointed at Qwen-Audio-CHAT, duplicating that row, and
+# omitted audio_info). BLOCKED is a MODEL-QUALITY verdict, not a technical one, and it
+# is not fixable by prompting: across 12 stimuli x 6 decoding variants (greedy,
+# sampled, with/without an <|answer|> primer, min_new_tokens) it returns an EMPTY
+# string for 3-10 of 12 and otherwise off-task AudioSet tags ("Electronic instrument",
+# "Audio equipment") or degenerate text ("VirtuaGirl |||software", "COllision
+# sEQuencer 16xBRIDGE"). The audio path is provably fine -- the model's native
+# <|caption|> task returns "A sound is being made." -- the checkpoint simply was never
+# instruction-tuned, which is why the Qwen-Audio paper reports only the Chat variant on
+# QA benchmarks. Use Qwen-Audio-Chat (already READY) for the paper's Qwen-Audio row.
+
+# --- Kimi-Audio ------------------------------------------------------------
+# Needed a pure-PyTorch SDPA shim standing in for flash-attn (which ships no sm_120
+# kernels); load_detokenizer=False since we only want text. Smoke-tested on GPU 3.
+READY	Kimi-Audio-7B-Instruct	${AIB_VENVS}/kimi_audio/bin/python	inference/kimi_audio.py	-
