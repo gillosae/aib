@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+title: "Auditory Illusion Benchmark for Large Audio Language Models"
+authors:
+  - family-names: Kim
+    given-names: Hayoon
+  - family-names: Hong
+    given-names: Eunice
+  - family-names: Lee
+    given-names: Kyogu
+license: MIT
+repository-code: "https://github.com/gillosae/aib"
+url: "https://gillosae.github.io/aib"
+preferred-citation:
+  type: conference-paper
+  title: "Auditory Illusion Benchmark for Large Audio Language Models"
+  authors:
+    - family-names: Kim
+      given-names: Hayoon
+    - family-names: Hong
+      given-names: Eunice
+    - family-names: Lee
+      given-names: Kyogu
+  collection-title: "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)"
+  year: 2026
+  url: "https://arxiv.org/abs/2609.02277"
+  identifiers:
+    - type: other
+      value: "arXiv:2609.02277"
+      description: arXiv preprint
